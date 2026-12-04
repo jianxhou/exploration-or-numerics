@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Round 3: mean log regret at $T=250$ by arm and dimension group under the gradient-based optimiser, with inferred noise (the cells of the earlier sections) and with fixed noise, beside their published runs 1 to 30 for the methods they share. Lower is better. Means are unpaired and use the complete cells of each column, so differences between columns can deviate slightly from the paired differences of Tables~\ref{tab:r3-diff} and~\ref{tab:r3-measures}. Under the failure rule 4 fixed-noise cells failed (EI on BraninForrester, 2 of 30 seeds; LogEI on Branin, 1 of 30 seeds; LogEI on Cosines, 1 of 30 seeds); each entry uses the complete cells of its column. Post hoc.}
+\label{tab:r3-meanlog}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{3}{c}{Inferred noise} & \multicolumn{3}{c}{Fixed noise} & \multicolumn{3}{c}{Their runs 1--30} \\
+Arm & All 10 & $d\leq2$ & $d\geq6$ & All 10 & $d\leq2$ & $d\geq6$ & All 10 & $d\leq2$ & $d\geq6$ \\
+\midrule
+Exploit & $-$1.45 & $-$2.20 & $-$0.32 & $-$3.77 & $-$5.88 & $-$0.59 & $-$4.92 & $-$7.81 & $-$0.57 \\
+EI & $-$2.83 & $-$4.67 & $-$0.06 & $-$3.91 & $-$6.25 & $-$0.41 & $-$6.32 & $-$10.21 & $-$0.49 \\
+eps-RS & $-$2.95 & $-$4.60 & $-$0.49 & $-$5.57 & $-$8.60 & $-$1.02 & $-$6.62 & $-$10.63 & $-$0.59 \\
+eps-PF & $-$3.13 & $-$4.91 & $-$0.47 & $-$5.70 & $-$8.82 & $-$1.02 & $-$6.92 & $-$11.15 & $-$0.57 \\
+LogEI & $-$2.74 & $-$4.42 & $-$0.20 & $-$4.98 & $-$7.55 & $-$1.12 & -- & -- & -- \\
+UCB ($\beta=2$) & $-$3.23 & $-$4.91 & $-$0.71 & $-$5.14 & $-$7.90 & $-$1.00 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

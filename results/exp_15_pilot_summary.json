@@ -1,0 +1,238 @@
+{
+ "protocol": "docs/posthoc_protocol_r3.md@exp15-protocol-part1",
+ "note": "pilot cells use seeds >= 900 and are never analysed",
+ "stages": {
+  "S1_lowered": {
+   "stage": "S1_lowered",
+   "surrogate": "S1",
+   "floor": "lowered",
+   "n_declared": 40,
+   "n_files": 40,
+   "n_complete": 40,
+   "n_failed": 0,
+   "n_runner_errors": 0,
+   "failed_cells": [],
+   "all_stored_values_finite": true,
+   "wall_time_s_median": 12.4255,
+   "wall_time_s_max": 48.808,
+   "wall_time_s_by_problem": {
+    "WangFreitas": 7.8759999999999994,
+    "Branin": 12.385,
+    "GoldsteinPriceLog": 13.100000000000001,
+    "Hartmann6Log": 10.8595,
+    "GSobolLog": 42.965
+   },
+   "jitter_max": 0.0,
+   "n_cells_with_jitter": 0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "effective_noise_standardised_units": {
+    "WangFreitas": {
+     "d": 1,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 2.0845610589620802e-06,
+       "max": 1.1150421735717219e-05,
+       "n": 8
+      },
+      "100": {
+       "min": 1.8310476088752604e-06,
+       "max": 2.1907449226982757e-05,
+       "n": 8
+      },
+      "250": {
+       "min": 6.054890746189666e-07,
+       "max": 5.420245686905507e-05,
+       "n": 8
+      }
+     }
+    },
+    "Branin": {
+     "d": 2,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 2.266798863412415e-10,
+       "max": 8.126854276637447e-09,
+       "n": 8
+      },
+      "100": {
+       "min": 2.946520997096498e-10,
+       "max": 1.5860975670920356e-08,
+       "n": 8
+      },
+      "250": {
+       "min": 3.3489597947630537e-10,
+       "max": 3.909478870223952e-08,
+       "n": 8
+      }
+     }
+    },
+    "Hartmann6Log": {
+     "d": 6,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 1.60578052746414e-07,
+       "max": 6.33608088723799e-07,
+       "n": 8
+      },
+      "100": {
+       "min": 1.479385971194148e-07,
+       "max": 9.657482643308327e-07,
+       "n": 8
+      },
+      "250": {
+       "min": 1.7277939329783927e-07,
+       "max": 2.117164910614335e-06,
+       "n": 8
+      }
+     }
+    },
+    "GSobolLog": {
+     "d": 10,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 4.6163019646790405e-08,
+       "max": 7.953247158617455e-08,
+       "n": 8
+      },
+      "100": {
+       "min": 3.171557670818088e-08,
+       "max": 4.615630646207504e-08,
+       "n": 8
+      },
+      "250": {
+       "min": 2.7350870162919097e-08,
+       "max": 5.32260600527232e-08,
+       "n": 8
+      }
+     }
+    }
+   }
+  },
+  "S0": {
+   "stage": "S0",
+   "surrogate": "S0",
+   "floor": null,
+   "n_declared": 2,
+   "n_files": 2,
+   "n_complete": 2,
+   "n_failed": 0,
+   "n_runner_errors": 0,
+   "failed_cells": [],
+   "all_stored_values_finite": true,
+   "wall_time_s_median": 19.0475,
+   "wall_time_s_max": 19.948,
+   "wall_time_s_by_problem": {
+    "Branin": 19.0475
+   },
+   "jitter_max": 0.0,
+   "n_cells_with_jitter": 0,
+   "likelihood_classes": [
+    "GaussianLikelihood"
+   ]
+  },
+  "J3": {
+   "stage": "J3",
+   "surrogate": "S0",
+   "floor": null,
+   "n_declared": 2,
+   "n_files": 2,
+   "n_complete": 2,
+   "n_failed": 0,
+   "n_runner_errors": 0,
+   "failed_cells": [],
+   "all_stored_values_finite": true,
+   "wall_time_s_median": 21.9025,
+   "wall_time_s_max": 25.447,
+   "wall_time_s_by_problem": {
+    "Branin": 18.358,
+    "GSobolLog": 25.447
+   },
+   "jitter_max": 0.0,
+   "n_cells_with_jitter": 0,
+   "likelihood_classes": [
+    "GaussianLikelihood"
+   ]
+  },
+  "S2": {
+   "stage": "S2",
+   "surrogate": "S2",
+   "floor": null,
+   "n_declared": 18,
+   "n_files": 18,
+   "n_complete": 18,
+   "n_failed": 0,
+   "n_runner_errors": 0,
+   "failed_cells": [],
+   "all_stored_values_finite": true,
+   "wall_time_s_median": 118.78649999999999,
+   "wall_time_s_max": 189.326,
+   "wall_time_s_by_problem": {
+    "WangFreitas": 118.1635,
+    "Branin": 151.75900000000001,
+    "GoldsteinPriceLog": 116.289
+   },
+   "jitter_max": 0.001,
+   "n_cells_with_jitter": 14,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "effective_noise_standardised_units": {
+    "WangFreitas": {
+     "d": 1,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      },
+      "100": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      },
+      "250": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      }
+     }
+    },
+    "Branin": {
+     "d": 2,
+     "noise_std_units_by_n_obs": {
+      "50": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      },
+      "100": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      },
+      "250": {
+       "min": 1.0099999999999999e-06,
+       "max": 1.0099999999999999e-06,
+       "n": 6
+      }
+     }
+    }
+   }
+  }
+ },
+ "decision": {
+  "floor": "lowered",
+  "rule": "lowered floor unless more than 5% of the pilot cells fail",
+  "failed_fraction_lowered_floor": 0.0,
+  "decided_at": "2026-11-29 00:22:12"
+ },
+ "versions": {
+  "python": "3.11.15",
+  "torch": "2.12.0",
+  "botorch": "0.17.2",
+  "gpytorch": "1.15.2",
+  "numpy": "2.4.6"
+ }
+}

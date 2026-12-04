@@ -1,0 +1,100 @@
+{
+ "config": {
+  "arms": [
+   "EI",
+   "LogEI",
+   "LogNEI",
+   "UCB",
+   "Exploit",
+   "eps-RS",
+   "eps-PF"
+  ],
+  "problems": {
+   "Branin": 2,
+   "SixHumpCamel": 2,
+   "Ackley4": 4,
+   "Hartmann6": 6
+  },
+  "noise_fracs": [
+   0.05,
+   0.2
+  ],
+  "n_seeds": 30,
+  "T_total": 40,
+  "protocol": "docs/hilo_exploratory_protocol.md@ea9b47e",
+  "versions": {
+   "python": "3.11.15",
+   "torch": "2.12.0",
+   "botorch": "0.17.2",
+   "gpytorch": "1.15.2",
+   "numpy": "2.4.6",
+   "pymoo": "0.6.1.6"
+  }
+ },
+ "gates": {
+  "a_file_count": {
+   "n_files": 1680,
+   "expected": 1680,
+   "n_missing": 0,
+   "n_wrong_length": 0,
+   "passed": true
+  },
+  "b_finite": {
+   "n_nonfinite": 0,
+   "passed": true
+  },
+  "c_shared_designs_and_noise": {
+   "n_problem_seed_groups": 120,
+   "n_mismatches": 0,
+   "mismatches": [],
+   "passed": true
+  },
+  "d_versions": {
+   "n_version_or_protocol_mismatch": 0,
+   "passed": true
+  },
+  "all_passed": true,
+  "passed": true
+ },
+ "manifest": {
+  "n_files": 1680,
+  "sha256_of_listing": "34f1f0b192268b3c865d2ae4d2e034402ae4b42de480d9b8e3e69dcc38933d4c"
+ },
+ "wall_time_s": {
+  "EI": {
+   "mean": 2.542379166666667,
+   "median": 2.3209999999999997,
+   "total_h": 0.16949194444444446
+  },
+  "LogEI": {
+   "mean": 2.7042875,
+   "median": 2.454,
+   "total_h": 0.18028583333333334
+  },
+  "LogNEI": {
+   "mean": 3.873875,
+   "median": 3.5925000000000002,
+   "total_h": 0.2582583333333333
+  },
+  "UCB": {
+   "mean": 2.5262416666666665,
+   "median": 2.2915,
+   "total_h": 0.1684161111111111
+  },
+  "Exploit": {
+   "mean": 1.8772041666666666,
+   "median": 1.741,
+   "total_h": 0.12514694444444444
+  },
+  "eps-RS": {
+   "mean": 1.8139791666666667,
+   "median": 1.6604999999999999,
+   "total_h": 0.12093194444444445
+  },
+  "eps-PF": {
+   "mean": 1.7884666666666669,
+   "median": 1.6844999999999999,
+   "total_h": 0.11923111111111112
+  }
+ }
+}

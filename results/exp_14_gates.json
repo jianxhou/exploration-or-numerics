@@ -1,0 +1,25 @@
+{
+ "a_file_count": {
+  "n_files": 1680,
+  "expected": 1680,
+  "n_missing": 0,
+  "n_wrong_length": 0,
+  "passed": true
+ },
+ "b_finite": {
+  "n_nonfinite": 0,
+  "passed": true
+ },
+ "c_shared_designs_and_noise": {
+  "n_problem_seed_groups": 120,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "passed": true
+ },
+ "d_versions": {
+  "n_version_or_protocol_mismatch": 0,
+  "passed": true
+ },
+ "all_passed": true,
+ "passed": true
+}

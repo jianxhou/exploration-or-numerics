@@ -1,0 +1,99 @@
+{
+ "freeze": {
+  "commit": "fccc28a",
+  "date": "2026-06-23"
+ },
+ "events": [
+  {
+   "event": "Round-3 protocol, part 1 (surrogate variants, cells, gates, failure rule)",
+   "commit": "fb95304",
+   "date": "2026-11-29",
+   "state": "no round-3 cell; results of rounds 1 and 2 and the reviewer's table visible",
+   "day": 159
+  },
+  {
+   "event": "Round-3 protocol, part 2 (analyses, framing rules with their sentences)",
+   "commit": "83246dd",
+   "date": "2026-11-29",
+   "state": "pilot cells only (seeds 900 and above, never analysed); no production cell",
+   "day": 159
+  },
+  {
+   "event": "Round-3 analysis script",
+   "commit": "a50caa9",
+   "date": "2026-11-29",
+   "state": "no round-3 result read",
+   "day": 159
+  },
+  {
+   "event": "Pilot summary with the decision on the noise floor",
+   "commit": "86cf179",
+   "date": "2026-11-29",
+   "state": "pilot cells only; counts, failures, timing and effective noise read",
+   "day": 159
+  },
+  {
+   "event": "Control re-run with the default surrogate (120 cells) complete, gates and control gate passed",
+   "commit": "bdebe04",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "Fixed-noise cells of Exploit, EI, eps-RS and eps-PF (1200) complete, gates passed",
+   "commit": "bdebe04",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "First round-3 analysis output",
+   "commit": "bdebe04",
+   "date": "2026-11-29",
+   "state": "analyses first computed, on the jobs complete at that time",
+   "day": 159
+  },
+  {
+   "event": "Protocol amendment R3-A1 (wording of one rule corrected; presentation added)",
+   "commit": "fe50b03",
+   "date": "2026-11-29",
+   "state": "results of the jobs complete at that time and one cold read seen",
+   "day": 159
+  },
+  {
+   "event": "Protocol amendment R3-A2 (one added quantity renamed, its absolute form and the terms of the budget measure added)",
+   "commit": "820743c",
+   "date": "2026-11-29",
+   "state": "the same results, the cold read and its confirming pass seen",
+   "day": 159
+  },
+  {
+   "event": "Fixed-noise cells of LogEI and UCB (600) complete, gates passed",
+   "commit": "4d6073c",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "Cells with their surrogate settings (540) complete, gates passed",
+   "commit": "d6ca471",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "Cells of EI with BoTorch's default restart rule (300) complete, gates passed",
+   "commit": "2a48c6f",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "Protocol amendment R3-A3 (sentence of the restart rule for a case that part 2 did not foresee)",
+   "commit": "70533dd",
+   "date": "2026-11-29",
+   "state": "results of all five jobs seen",
+   "day": 159
+  }
+ ]
+}

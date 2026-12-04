@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering
+\caption{Event order of rounds 3 and 4, from the git history of the author's working repository, in days relative to the Phase-3 freeze $F$ as in Table~\ref{tab:timeline}. Rows are in commit order. The receipts of a job and the analysis output that first includes it can share one commit; a job enters the analysis only with a passed receipt.}
+\label{tab:r3-timeline}
+\footnotesize
+\begin{tabular}{p{5.6cm}llp{5.4cm}}
+\toprule
+Event & Commit & Day & Data in existence / analyses visible \\
+\midrule
+Round-3 protocol, part 1 (surrogate variants, cells, gates, failure rule) & \texttt{fb95304} & $F{+}159$ & no round-3 cell; results of rounds 1 and 2 and the six stall-diagnostic rows visible \\
+Round-3 protocol, part 2 (analyses, framing rules with their sentences) & \texttt{83246dd} & $F{+}159$ & pilot cells only (seeds 900 and above, never analysed); no production cell \\
+Round-3 analysis script & \texttt{a50caa9} & $F{+}159$ & no round-3 result read \\
+Pilot summary with the decision on the noise floor & \texttt{86cf179} & $F{+}159$ & pilot cells only; counts, failures, timing and effective noise read \\
+Control re-run with the default surrogate (120 cells) complete, gates and control gate passed & \texttt{bdebe04} & $F{+}159$ & job enters the analysis \\
+Fixed-noise cells of Exploit, EI, eps-RS and eps-PF (1200) complete, gates passed & \texttt{bdebe04} & $F{+}159$ & job enters the analysis \\
+First round-3 analysis output & \texttt{bdebe04} & $F{+}159$ & analyses first computed, on the jobs complete at that time \\
+Protocol amendment R3-A1 (wording of one rule corrected; presentation added) & \texttt{fe50b03} & $F{+}159$ & results of the jobs complete at that time and one reading seen \\
+Protocol amendment R3-A2 (one added quantity renamed, its absolute form and the terms of the budget measure added) & \texttt{820743c} & $F{+}159$ & the same results, the reading and the check of its corrections seen \\
+Fixed-noise cells of LogEI and UCB (600) complete, gates passed & \texttt{4d6073c} & $F{+}159$ & job enters the analysis \\
+Cells with their surrogate settings (540) complete, gates passed & \texttt{d6ca471} & $F{+}159$ & job enters the analysis \\
+Cells of EI with BoTorch's default restart rule (300) complete, gates passed & \texttt{2a48c6f} & $F{+}159$ & job enters the analysis \\
+Protocol amendment R3-A3 (sentence of the restart rule for a case that part 2 did not foresee) & \texttt{70533dd} & $F{+}159$ & results of all five jobs seen \\
+\midrule
+Round-4 protocol (job, pilot, gates, analyses, rules with their sentences) & \texttt{fe84b5c} & $F{+}159$ & no round-4 cell; results of rounds 1 to 3 visible, with the fixed-noise comparisons that need no new cell \\
+Round-4 runner and the class that records the initialiser's fallback & \texttt{061175f} & $F{+}159$ & no round-4 cell \\
+Pilot summary with the decision to keep the fallback record & \texttt{d50d6e7} & $F{+}159$ & pilot cells only (seed 900, never analysed); counts, timing, noise record and identity of inputs read \\
+Round-4 analysis script & \texttt{26b4403} & $F{+}159$ & no production cell read \\
+Round-4 analysis output on round-3 cells (comparisons with LogEI, probe record, check of the numbers already seen) & \texttt{2ff8fcb} & $F{+}159$ & no production cell read \\
+Cells of EI with BoTorch's default restart rule and fixed noise (300) complete, gates passed & \texttt{edfa7b7} & $F{+}159$ & job enters the analysis \\
+First round-4 analysis output with the new cells & \texttt{2f323ad} & $F{+}159$ & analyses with the new arm first computed \\
+Protocol amendment R4-A1 (wording beside the rule sentences corrected; leave-one-problem-out values and a bound for the failed cells added) & \texttt{5bde5cb} & $F{+}159$ & results of the new cells and one reading seen, with the values already computed \\
+Round-4 sensitivity output of the amendment (one problem left out, failed cells carried forward) & \texttt{7a6ac48} & $F{+}159$ & computed after the amendment \\
+\bottomrule
+\end{tabular}
+\end{table}

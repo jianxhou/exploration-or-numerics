@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Round 4: LogEI, eps-PF and eps-RS, each minus EI with BoTorch's default restart rule, in mean log regret at $T=250$ with fixed noise, gradient-based optimiser, paired by seed. These are the differences of rules L and G. Problem rows give the 95\% interval over seeds. Group rows give the interval over seeds and, on the line below, the interval over problems. Negative values favour the first-named arm. A seed whose cell failed in either arm is dropped from the pair. Pairs where fewer than 30, by column 1: BraninForrester 28, Branin 26 and Cosines 24; columns 2 and 3: BraninForrester 28, Branin 27 and Cosines 25. Post hoc.}
+\label{tab:r4-vsei}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llll}
+\toprule
+ & LogEI minus & eps-PF minus & eps-RS minus \\
+Problem or group & EI (default rule) & EI (default rule) & EI (default rule) \\
+\midrule
+WangFreitas & $+4.93$ [$+2.50$, $+7.30$] & $+5.48$ [$+2.51$, $+8.37$] & $+1.37$ [$-1.67$, $+4.37$] \\
+BraninForrester & $-2.21$ [$-3.40$, $-1.06$] & $+0.05$ [$-0.97$, $+1.08$] & $+0.64$ [$-0.99$, $+2.53$] \\
+Branin & $-0.46$ [$-1.21$, $+0.18$] & $-0.25$ [$-1.09$, $+0.48$] & $-0.11$ [$-0.92$, $+0.55$] \\
+Cosines & $-0.78$ [$-2.00$, $+0.40$] & $-7.65$ [$-8.86$, $-6.31$] & $-5.34$ [$-7.00$, $-3.56$] \\
+GoldsteinPriceLog & $-1.26$ [$-2.15$, $-0.36$] & $-4.32$ [$-5.46$, $-3.10$] & $-1.84$ [$-3.63$, $+0.09$] \\
+SixHumpCamelLog & $+0.13$ [$-0.23$, $+0.52$] & $-1.02$ [$-1.53$, $-0.50$] & $-0.96$ [$-1.37$, $-0.56$] \\
+Hartmann6Log & $-2.18$ [$-2.61$, $-1.74$] & $-1.94$ [$-2.62$, $-1.23$] & $-1.86$ [$-2.64$, $-1.07$] \\
+GSobolLog & $-0.04$ [$-0.10$, $+0.03$] & $-0.10$ [$-0.23$, $+0.04$] & $-0.13$ [$-0.27$, $+0.02$] \\
+RosenbrockLog & $-0.08$ [$-0.14$, $-0.03$] & $-0.12$ [$-0.23$, $-0.01$] & $-0.15$ [$-0.24$, $-0.06$] \\
+StyblinskiTangLog & $-0.30$ [$-0.44$, $-0.19$] & $-0.04$ [$-0.11$, $+0.02$] & $-0.07$ [$-0.17$, $+0.01$] \\
+\midrule
+All 10 & $-0.22$ [$-0.54$, $+0.11$] & $-0.99$ [$-1.36$, $-0.62$] & $-0.85$ [$-1.29$, $-0.40$] \\
+ & \phantom{$+0.00$} [$-1.22$, $+1.09$] & \phantom{$+0.00$} [$-2.99$, $+0.94$] & \phantom{$+0.00$} [$-2.05$, $+0.10$] \\
+$d\leq2$ & $+0.06$ [$-0.47$, $+0.59$] & $-1.28$ [$-1.90$, $-0.67$] & $-1.04$ [$-1.78$, $-0.30$] \\
+ & \phantom{$+0.00$} [$-1.39$, $+2.13$] & \phantom{$+0.00$} [$-4.33$, $+1.94$] & \phantom{$+0.00$} [$-2.89$, $+0.49$] \\
+$d\geq6$ & $-0.65$ [$-0.77$, $-0.53$] & $-0.55$ [$-0.73$, $-0.37$] & $-0.55$ [$-0.76$, $-0.35$] \\
+ & \phantom{$+0.00$} [$-1.65$, $-0.06$] & \phantom{$+0.00$} [$-1.48$, $-0.06$] & \phantom{$+0.00$} [$-1.43$, $-0.09$] \\
+\bottomrule
+\end{tabular}
+\end{table}

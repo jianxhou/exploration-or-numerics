@@ -1,0 +1,35 @@
+\begin{table}[t]
+\centering
+\caption{Equivalence sets of Tables~\ref{tab:r2-table2-nsga} and \ref{tab:r2-table2-grad} under the two variants of the test. Text variant: one-sided test, as the paper of De~Ath et al.\ states it. Code variant: two-sided test, as their released code computes it (finding F3); under the code variant the MAD is also multiplied by $1.4826$ (finding F2), which rescales the lower values of Tables~\ref{tab:r2-table2-nsga} and~\ref{tab:r2-table2-grad} and changes nothing else. Post hoc.}
+\label{tab:r2-code-variant}
+\scriptsize
+\begin{tabular}{@{}llp{0.14\textwidth}p{0.25\textwidth}p{0.25\textwidth}@{}}
+\toprule
+Optimiser & Problem & Lowest median & Equivalent, text variant & Equivalent, code variant \\
+\midrule
+NSGA-II & WangFreitas & eps-RS & none & none \\
+NSGA-II & BraninForrester & eps-PF (exact front) & none & none \\
+NSGA-II & Branin & eps-PF (exact front) & none & none \\
+NSGA-II & Cosines & UCB ($\beta{=}2$) & none & eps-PF (exact front) \\
+NSGA-II & GoldsteinPriceLog & eps-PF (exact front) & none & none \\
+NSGA-II & SixHumpCamelLog & eps-PF (exact front) & eps-PF & eps-PF \\
+NSGA-II & Hartmann6Log & UCB ($\beta{=}2$) & EI, LogEI, eps-PF (exact front), eps-RS & EI, LogEI, eps-PF (exact front), eps-RS \\
+NSGA-II & Ackley8 & Exploit & eps-PF & eps-PF \\
+NSGA-II & GSobolLog & Exploit & eps-PF & eps-PF \\
+NSGA-II & RosenbrockLog & Exploit & UCB ($\beta{=}2$), eps-PF, eps-PF (exact front), eps-RS & UCB ($\beta{=}2$), eps-PF, eps-PF (exact front), eps-RS \\
+NSGA-II & StyblinskiTangLog & eps-PF (exact front) & EI, LogEI, UCB ($\beta{=}2$) & EI, LogEI, UCB ($\beta{=}2$) \\
+\midrule
+gradient-based & WangFreitas & Random & Explore & Explore \\
+gradient-based & BraninForrester & EI & none & none \\
+gradient-based & Branin & EI & none & none \\
+gradient-based & Cosines & UCB ($\beta{=}2$) & EI & EI, UCB (schedule) \\
+gradient-based & GoldsteinPriceLog & UCB ($\beta{=}2$) & none & none \\
+gradient-based & SixHumpCamelLog & UCB ($\beta{=}2$) & eps-RS & eps-RS, eps-PF \\
+gradient-based & Hartmann6Log & UCB ($\beta{=}2$) & EI, LogEI, eps-RS, eps-PF & EI, LogEI, eps-RS, eps-PF \\
+gradient-based & Ackley8 & Exploit & none & none \\
+gradient-based & GSobolLog & Exploit & none & none \\
+gradient-based & RosenbrockLog & Exploit & UCB ($\beta{=}2$), eps-RS, eps-PF & UCB ($\beta{=}2$), eps-RS, eps-PF \\
+gradient-based & StyblinskiTangLog & UCB ($\beta{=}2$) & none & LogEI \\
+\bottomrule
+\end{tabular}
+\end{table}

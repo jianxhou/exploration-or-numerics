@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{The probe record with inferred and with fixed noise, gradient-based optimiser. All zero: the share of iterations at which EI is exactly zero at all 64 raw samples of the EI arm as run, over the whole run and, with fixed noise, over the first 50 and the last 100 iterations. No gradient: the share of iterations at which no raw sample has a non-zero gradient, for EI as run and for LogEI, the control. Fallback: the share of iterations of EI with BoTorch's default restart rule and fixed noise at which the initialiser found no positive raw sample after its redraws (round 4). Shares pool the iterations of the complete cells of the 30 seeds. Failed cells are left out, which leaves fewer than 30 cells for EI as run with fixed noise: BraninForrester 28; LogEI with fixed noise: Branin 29 and Cosines 29; EI with the default rule: BraninForrester 28, Branin 27 and Cosines 25. Inferred noise: the cells of the earlier sections. Post hoc.}
+\label{tab:r4-probe}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{EI as run, all zero} & \multicolumn{2}{c}{EI as run, no gradient} & \multicolumn{2}{c}{LogEI, no gradient} & \multicolumn{3}{c}{EI (default rule), fallback} \\
+Problem & inferred & fixed & first 50 & last 100 & inferred & fixed & inferred & fixed & all & first 50 & last 100 \\
+\midrule
+WangFreitas & $0.010$ & $0.346$ & $0.000$ & $0.587$ & $0.010$ & $0.345$ & $0.000$ & $0.000$ & $0.171$ & $0.000$ & $0.283$ \\
+BraninForrester & $0.006$ & $0.861$ & $0.361$ & $0.990$ & $0.075$ & $0.876$ & $0.000$ & $0.000$ & $0.813$ & $0.292$ & $0.961$ \\
+Branin & $0.000$ & $0.815$ & $0.205$ & $0.976$ & $0.000$ & $0.836$ & $0.000$ & $0.000$ & $0.693$ & $0.109$ & $0.872$ \\
+Cosines & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+GoldsteinPriceLog & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+SixHumpCamelLog & $0.001$ & $0.000$ & $0.000$ & $0.000$ & $0.067$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+Hartmann6Log & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+GSobolLog & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+RosenbrockLog & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+StyblinskiTangLog & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ & $0.000$ \\
+\bottomrule
+\end{tabular}
+\end{table}

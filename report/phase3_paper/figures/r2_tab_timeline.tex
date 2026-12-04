@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Event order of round 2, from the git history of the author's working repository, in days relative to the Phase-3 freeze $F$ as in Table~\ref{tab:timeline}. Rows are in commit order.}
+\label{tab:r2-timeline}
+\footnotesize
+\begin{tabular}{p{5.6cm}llp{5.4cm}}
+\toprule
+Event & Commit & Day & Data in existence / analyses visible \\
+\midrule
+Round-2 protocol, part 1 (arms, cells, gates) & \texttt{cd3b9f7} & $F{+}158$ & no round-2 cell; results of the earlier sections visible \\
+Round-2 arms, runner and tests & \texttt{4e368a5} & $F{+}158$ & pilot cells only (seeds 900 and above, never analysed) \\
+Round-2 protocol, analysis part: analyses, status rules, framings & \texttt{249b2ce} & $F{+}158$ & no round-2 analysis computed \\
+Round-2 analysis script and first output & \texttt{ba7e35b} & $F{+}158$ & analyses first computed, on the arms of the earlier sections \\
+Protocol amendment R2-A2 (statuses per comparator, added measures) & \texttt{d19f8e8} & $F{+}158$ & interim results read; no threshold changed \\
+Cells of UCB (schedule), NSGA-II complete, gates passed & \texttt{60211ef} & $F{+}158$ & arm enters the analysis \\
+Protocol amendment R2-A3 (the measures and rules on their published runs) & \texttt{b08adf1} & $F{+}158$ & a recomputation of part of the baseline seen; no rule changed \\
+Protocol amendment R2-A4 (change between budgets, probability by dimension group, two sensitivities of the baseline) & \texttt{9dfe2a7} & $F{+}158$ & baseline computed and read; the added quantities already computed by readers \\
+Protocol amendment R2-A5 (two sensitivities of the additions of R2-A4) & \texttt{7783eaf} & $F{+}158$ & additions of R2-A4 computed and read; both sensitivities already computed by readers \\
+Cells of eps-RS, NSGA-II complete, gates passed & \texttt{9a85269} & $F{+}158$ & arm enters the analysis \\
+Cells of UCB (schedule), gradient-based complete, gates passed & \texttt{00f2725} & $F{+}158$ & arm enters the analysis \\
+Protocol amendment R2-A6 (C1 counts with two comparisons per arm; two readings of rules recorded) & \texttt{2bc051c} & $F{+}158$ & all arms integrated and read; the counts already computed by readers \\
+\bottomrule
+\end{tabular}
+\end{table}

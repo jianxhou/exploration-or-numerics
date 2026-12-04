@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{What seven human-in-the-loop optimisation studies report: evaluations, number of design parameters, how noise is handled, and the acquisition rule. The evaluation counts are not all of one kind: one study pools workers into one model and one asks preference queries.}
+\label{tab:h-sources}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}llrrll@{}}
+\toprule
+Study & Task & Evaluations & Param. & Noise handling & Acquisition \\
+\midrule
+\citet{liao2026homi} & mid-air keyboard & 10 per method & 2 & not stated & learned rule + EI \\
+\citet{chan2022hilo} & 3D touch technique & 40 per designer & 4 & mean of 36 trials & hypervolume impr. \\
+\citet{dudley2019crowd} & map search & 10 per worker, pooled & 5 & fitted noise variance & EI \\
+\citet{kim2017hilbo} & step frequency & 20 per person & 1 & fitted noise variance & EI \\
+\citet{kadner2021adaptifont} & reading font & 95 per person & 3 & small fixed noise term & UCB \\
+\citet{koyama2020gallery} & photo enhancement & 15 plane queries & 12 & preference likelihood & EI over planes \\
+\citet{xu2023hip} & hip exoskeleton & 61 per run & 4 & window averaging & EI \\
+\bottomrule
+\end{tabular}
+\end{table}

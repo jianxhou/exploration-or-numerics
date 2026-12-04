@@ -1,0 +1,25 @@
+\begin{table}[t]
+\centering
+\caption{Event order of round 3, from the git history of the author's working repository, in days relative to the Phase-3 freeze $F$ as in Table~\ref{tab:timeline}. Rows are in commit order. The receipts of a job and the analysis output that first includes it can share one commit; a job enters the analysis only with a passed receipt.}
+\label{tab:r3-timeline}
+\footnotesize
+\begin{tabular}{p{5.6cm}llp{5.4cm}}
+\toprule
+Event & Commit & Day & Data in existence / analyses visible \\
+\midrule
+Round-3 protocol, part 1 (surrogate variants, cells, gates, failure rule) & \texttt{fb95304} & $F{+}159$ & no round-3 cell; results of rounds 1 and 2 and the reviewer's table visible \\
+Round-3 protocol, part 2 (analyses, framing rules with their sentences) & \texttt{83246dd} & $F{+}159$ & pilot cells only (seeds 900 and above, never analysed); no production cell \\
+Round-3 analysis script & \texttt{a50caa9} & $F{+}159$ & no round-3 result read \\
+Pilot summary with the decision on the noise floor & \texttt{86cf179} & $F{+}159$ & pilot cells only; counts, failures, timing and effective noise read \\
+Control re-run with the default surrogate (120 cells) complete, gates and control gate passed & \texttt{bdebe04} & $F{+}159$ & job enters the analysis \\
+Fixed-noise cells of Exploit, EI, eps-RS and eps-PF (1200) complete, gates passed & \texttt{bdebe04} & $F{+}159$ & job enters the analysis \\
+First round-3 analysis output & \texttt{bdebe04} & $F{+}159$ & analyses first computed, on the jobs complete at that time \\
+Protocol amendment R3-A1 (wording of one rule corrected; presentation added) & \texttt{fe50b03} & $F{+}159$ & results of the jobs complete at that time and one cold read seen \\
+Protocol amendment R3-A2 (one added quantity renamed, its absolute form and the terms of the budget measure added) & \texttt{820743c} & $F{+}159$ & the same results, the cold read and its confirming pass seen \\
+Fixed-noise cells of LogEI and UCB (600) complete, gates passed & \texttt{4d6073c} & $F{+}159$ & job enters the analysis \\
+Cells with their surrogate settings (540) complete, gates passed & \texttt{d6ca471} & $F{+}159$ & job enters the analysis \\
+Cells of EI with BoTorch's default restart rule (300) complete, gates passed & \texttt{2a48c6f} & $F{+}159$ & job enters the analysis \\
+Protocol amendment R3-A3 (sentence of the restart rule for a case that part 2 did not foresee) & \texttt{70533dd} & $F{+}159$ & results of all five jobs seen \\
+\bottomrule
+\end{tabular}
+\end{table}

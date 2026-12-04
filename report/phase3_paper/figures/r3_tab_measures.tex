@@ -1,0 +1,29 @@
+\begin{table}[t]
+\centering
+\caption{Round 3: the measures of round 2 in their gradient-based form, with inferred and with fixed noise, beside the same quantity on their published runs 1 to 30. Counts are problems of 10. The relation at least as effective uses the test of round 2 with one Holm family in all three columns, the two eps-greedy arms against EI. The counts on their runs can therefore differ from Table~\ref{tab:r2-baseline}, whose family includes their UCB. Differences carry the interval that resamples seeds and, on the line below, the interval that resamples problems. The intervals on their runs are drawn anew here and can differ in the second decimal from Table~\ref{tab:r2-baseline}. The last column says whether the fixed-noise point value lies closer to the one on their runs (toward), further from it (away) or at the same distance. The arm eps-PF is the gradient-side arm here and eFront in their runs. A seed whose fixed-noise cell failed is dropped from the pair (EI on BraninForrester, 2 of 30 seeds). No status is assigned. Post hoc.}
+\label{tab:r3-measures}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{p{5.3cm}llll}
+\toprule
+Measure & Inferred noise & Fixed noise & Their runs & Moves \\
+\midrule
+eps-RS at least as effective as EI, $T=250$ & 7 & 10 & 9 & toward \\
+eps-RS at least as effective as EI, $T=50$ & 7 & 9 & 10 & toward \\
+eps-RS: advantage over EI at $T=50$ minus at $T=250$ & $-0.58$ [$-0.94$, $-0.23$] & $-0.15$ [$-0.67$, $+0.36$] & $+0.17$ [$-0.32$, $+0.66$] & toward \\
+ & \phantom{$+0.00$} [$-1.38$, $+0.12$] & \phantom{$+0.00$} [$-0.67$, $+0.46$] & \phantom{$+0.00$} [$-1.98$, $+1.77$] & \\
+eps-RS: EI has the higher median at $T=50$ & 4 & 8 & 8 & toward \\
+eps-RS: EI's ratio to the arm shrinks by $T=250$ & 3 & 5 & 6 & toward \\
+eps-PF at least as effective as EI, $T=250$ & 8 & 9 & 10 & toward \\
+eps-PF at least as effective as EI, $T=50$ & 6 & 9 & 10 & toward \\
+eps-PF: advantage over EI at $T=50$ minus at $T=250$ & $-0.62$ [$-0.90$, $-0.35$] & $-0.18$ [$-0.60$, $+0.25$] & $-0.09$ [$-0.62$, $+0.44$] & toward \\
+ & \phantom{$+0.00$} [$-1.10$, $-0.18$] & \phantom{$+0.00$} [$-0.99$, $+0.68$] & \phantom{$+0.00$} [$-1.74$, $+1.16$] & \\
+eps-PF: EI has the higher median at $T=50$ & 3 & 8 & 9 & toward \\
+eps-PF: EI's ratio to the arm shrinks by $T=250$ & 2 & 4 & 5 & toward \\
+EI minus Exploit, $d\leq2$ (negative: Exploit worse) & $-2.47$ [$-2.99$, $-1.94$] & $-0.41$ [$-1.20$, $+0.38$] & $-2.40$ [$-3.23$, $-1.58$] & away \\
+ & \phantom{$+0.00$} [$-5.01$, $-0.29$] & \phantom{$+0.00$} [$-3.43$, $+2.59$] & \phantom{$+0.00$} [$-4.07$, $-0.83$] & \\
+EI minus Exploit, $d\geq6$ (negative: Exploit worse) & $+0.26$ [$+0.13$, $+0.38$] & $+0.18$ [$+0.03$, $+0.34$] & $+0.08$ [$-0.13$, $+0.27$] & toward \\
+ & \phantom{$+0.00$} [$-0.36$, $+0.87$] & \phantom{$+0.00$} [$+0.03$, $+0.32$] & \phantom{$+0.00$} [$-0.40$, $+0.34$] & \\
+\bottomrule
+\end{tabular}
+\end{table}

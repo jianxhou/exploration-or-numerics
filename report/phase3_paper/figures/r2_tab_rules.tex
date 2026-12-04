@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering
+\caption{Criteria and status rules behind Table~\ref{tab:r2-claims}, as written in the round-2 protocol before the per-problem medians and tests were computed and with the $T=250$ results of the earlier sections known. They apply to the NSGA-II arms. The eps-greedy arms of the rules are the exact-front eps-PF arm and an eps-RS arm; the pre-registered eps-PF arm sets no status and is reported beside them. These arm sets and the split of statuses by comparator were written down in an amendment after the first results had been read (Appendix~\ref{app:prereg}). An arm is at least as effective as another when it has a lower median regret, or when a one-sided paired Wilcoxon test does not reject at $0.05$ after Holm correction over the comparisons made for that claim on that problem. The equivalent set is that of Table~\ref{tab:r2-table2-nsga}, recomputed on the arms named. A part of a claim that needs an arm this study did not run is not tested, and a status is given per comparator while one comparator is missing. Because the label at least as effective rests on non-rejection, a larger Holm family makes it easier to obtain. Where a rule names every available arm in its first clause and a later clause names no arm, the later clause was applied to every arm as well; this decides S1, which would be partly consistent if one arm sufficed. Table~\ref{tab:r2-baseline} applies the same rules to their published runs.}
+\label{tab:r2-rules}
+\scriptsize
+\begin{tabular}{@{}lp{0.46\textwidth}p{0.44\textwidth}@{}}
+\toprule
+ & Criterion & Status rule \\
+\midrule
+C1 & Count of their ten problems on which each eps-greedy arm is at least as effective as EI and as UCB under their schedule at $T=250$. Budget part: the All-10 advantage over EI in mean log regret at $T=50$ against $T=250$, with the same counts at $T=50$ and $T=100$ reported. & $T=250$: consistent if every available eps-greedy arm reaches 8 of 10 against both comparators; partly consistent if 5 of 10 against both, or 8 against one; otherwise not consistent. Budget: consistent if the advantage is larger at $T=50$ for every available eps-greedy arm; not consistent if smaller for every one; otherwise partly consistent. \\
+\addlinespace[2pt]
+C2 & On each of their three $d=10$ problems, whether each eps-greedy arm has a lower median regret than both EI and UCB under their schedule. & Consistent if every available eps-greedy arm does so on all three; partly consistent if at least one does so on two; otherwise not consistent. \\
+\addlinespace[2pt]
+C3 & Count of their ten problems on which an eps-greedy arm has the lowest median or is in the equivalent set, among their methods run here and among all NSGA-II arms other than the pre-registered eps-PF. & For each reading: consistent from 8 of 10, partly consistent from 5, otherwise not consistent. The less favourable reading sets the status. \\
+\addlinespace[2pt]
+C4 & Count of their three $d=10$ problems on which Exploit has the lowest median or is in the equivalent set among their methods run here; the count over their four problems with $d\geq6$ is reported beside it. The mechanism needs a measurement of surrogate accuracy. & Performance: consistent from 2 of 3, partly consistent at 1, not consistent at 0. Mechanism: not tested. \\
+\addlinespace[2pt]
+C5 & Needs a sweep over $\epsilon$ and untransformed problems. & Not tested. \\
+\addlinespace[2pt]
+S1 & Per problem and eps-greedy arm: (a) EI has the higher median regret at $T=50$; (b) the log ratio of EI's median to the arm's is smaller at $T=250$ than at $T=50$. & Consistent if (a) and (b) both hold on 6 of 10 problems for every available eps-greedy arm; partly consistent if one of them holds on 6, or both on 4; otherwise not consistent. \\
+\addlinespace[2pt]
+S2 & Schedule part, on their four problems with $d\geq6$: UCB under their schedule against UCB with $\beta=2$, one-sided paired Wilcoxon test with Holm correction over the four. Poor part, reported without a status: the count of the four on which UCB under their schedule has a higher median than EI, Exploit and every available eps-greedy arm. & Consistent if $\beta=2$ is significantly better on 3 of 4; partly consistent on 2; otherwise not consistent. \\
+\addlinespace[2pt]
+S3 & WangFreitas: share of seeds whose regret at $T=250$ is at least 1, per arm. & Consistent if more than half of the Exploit seeds and fewer than half of the eps-RS seeds stall; partly consistent if only the first holds; otherwise not consistent. \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,39 @@
+\begin{table}[t]
+\centering
+\caption{This study's measures and status rules applied to the published runs 1 to 30 of De~Ath et al., whose initial designs this study's 30 seeds use, beside the corresponding quantities for this study's NSGA-II arms. Their eps-PF stands beside exact-front eps-PF and their UCB beside UCB (schedule). This baseline sets no status. It was added by protocol amendments, each after a recomputation of part of it had been seen (Appendix~\ref{app:prereg}). Differences in mean log regret are EI minus the method, positive when the method is better. Intervals are 95\% intervals that resample runs within problems. The Holm family of the C1 counts has four comparisons per problem on their runs and for this study. With two comparisons per method their counts at $T=250$ are eps-PF~10 and 10; eps-RS~9 and 10, and this study's exact-front eps-PF~10 and 10; eps-RS~7 and 10, for which the rule gives partly consistent. Post hoc.}
+\label{tab:r2-baseline}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}l>{\raggedright\arraybackslash}p{0.25\textwidth}>{\raggedright\arraybackslash}p{0.32\textwidth}>{\raggedright\arraybackslash}p{0.33\textwidth}@{}}
+\toprule
+ & Quantity & Their runs 1 to 30 & This study, NSGA-II \\
+\midrule
+C1 & Problems of 10 on which the method is at least as effective as EI and as their UCB, $T=250$ & eps-PF~10 and 10; eps-RS~10 and 10 & exact-front eps-PF~10 and 10; eps-RS~9 and 10 \\
+ & Word of the rule, $T=250$ & consistent & consistent \\
+ & Advantage over EI in mean log regret at $T=50$ and $T=250$ & eps-PF~$+0.51$ [$+0.10$, $+0.91$] and $+0.60$ [$+0.12$, $+1.06$]; eps-RS~$+0.47$ [$+0.04$, $+0.88$] and $+0.29$ [$-0.26$, $+0.84$] & exact-front eps-PF~$+0.27$ [$+0.03$, $+0.51$] and $+1.37$ [$+1.09$, $+1.65$]; eps-RS~$-0.20$ [$-0.51$, $+0.12$] and $+0.31$ [$-0.04$, $+0.68$] \\
+ & Advantage over EI in mean log regret at $T=100$ and $T=150$ & eps-PF~$-0.16$ [$-0.52$, $+0.20$] and $-0.05$ [$-0.41$, $+0.32$]; eps-RS~$-0.12$ [$-0.57$, $+0.33$] and $-0.005$ [$-0.48$, $+0.46$] & exact-front eps-PF~$+0.80$ [$+0.52$, $+1.09$] and $+1.08$ [$+0.82$, $+1.35$]; eps-RS~$-0.07$ [$-0.39$, $+0.26$] and $+0.002$ [$-0.30$, $+0.33$] \\
+ & Change of the advantage, $T=50$ minus $T=250$, same seeds at both budgets & eps-PF~$-0.09$ [$-0.61$, $+0.43$]; eps-RS~$+0.17$ [$-0.34$, $+0.66$] & exact-front eps-PF~$-1.10$ [$-1.36$, $-0.83$]; eps-RS~$-0.51$ [$-0.85$, $-0.19$] \\
+ & The change without WangFreitas & eps-PF~$+0.61$ [$+0.20$, $+1.03$]; eps-RS~$+1.08$ [$+0.71$, $+1.43$] & exact-front eps-PF~$-1.22$ [$-1.52$, $-0.93$]; eps-RS~$-0.22$ [$-0.52$, $+0.08$] \\
+ & Problems of 10 at least as effective as EI at $T=50$ & eps-PF~10; eps-RS~10 & exact-front eps-PF~9; eps-RS~6 \\
+ & Probability that a run ends below a run of EI, $T=50$ and $T=250$ & eps-PF~0.66 [0.61, 0.70] and 0.67 [0.64, 0.71]; eps-RS~0.64 [0.59, 0.68] and 0.66 [0.61, 0.69] & exact-front eps-PF~0.52 [0.48, 0.56] and 0.77 [0.74, 0.81]; eps-RS~0.44 [0.39, 0.48] and 0.58 [0.54, 0.62] \\
+ & Word of the rule, limited-budget qualifier (point estimates at $T=50$ and $T=250$) & partly consistent & not consistent \\
+C2 & Problems of 3 at $d=10$ with a lower median than EI and than their UCB & eps-PF~3 and 3; eps-RS~3 and 3 & exact-front eps-PF~3 and 3; eps-RS~2 and 3 \\
+ & Word of the rule & consistent & partly consistent \\
+ & Outside the rule: lead over EI in mean log regret at $d\leq2$ and at $d\geq6$, $T=250$ & eps-PF~$+0.94$ [$+0.17$, $+1.70$] and $+0.08$ [$-0.09$, $+0.26$]; eps-RS~$+0.42$ [$-0.48$, $+1.30$] and $+0.10$ [$-0.08$, $+0.27$] & exact-front eps-PF~$+1.99$ [$+1.53$, $+2.45$] and $+0.43$ [$+0.32$, $+0.54$]; eps-RS~$+0.20$ [$-0.38$, $+0.81$] and $+0.48$ [$+0.34$, $+0.64$] \\
+ & The lead at $d\leq2$ without WangFreitas & eps-PF~$-0.08$ [$-0.60$, $+0.40$]; eps-RS~$-1.10$ [$-1.80$, $-0.43$] & exact-front eps-PF~$+2.37$ [$+1.83$, $+2.92$]; eps-RS~$-0.91$ [$-1.41$, $-0.40$] \\
+ & Probability that a run ends below a run of EI at $d\leq2$, $d\geq6$ and $d=10$, $T=250$ & eps-PF~0.59 [0.54, 0.65], 0.79 [0.75, 0.84], 0.90 [0.86, 0.94]; eps-RS~0.57 [0.51, 0.63], 0.78 [0.73, 0.84], 0.85 [0.79, 0.90] & exact-front eps-PF~0.76 [0.71, 0.81], 0.80 [0.75, 0.85], 0.85 [0.81, 0.90]; eps-RS~0.50 [0.45, 0.55], 0.70 [0.65, 0.74], 0.74 [0.70, 0.79] \\
+C3 & Problems of 10 on which an eps-greedy method has the lowest median or is not separated from it & 10 among five of their methods (eps-PF alone 9, eps-RS alone 8) & 9 among their methods run here; 8 among the NSGA-II arms other than the pre-registered eps-PF \\
+ & Word of the rule & consistent & consistent (the less favourable of the two readings) \\
+C4 & Problems on which Exploit has the lowest median or is not separated from it: of 3 at $d=10$ and of 4 at $d\geq6$ & 3 and 4 among five methods & 2 and 2 among five methods \\
+ & Word of the rule, performance & consistent & consistent \\
+S1 & Problems of 10 with (a) EI behind at $T=50$ and (b) the ratio to the method shrinking by $T=250$ & eps-PF~9 and 5 (8 and 4 of 9 without WangFreitas); eps-RS~8 and 6 & exact-front eps-PF~6 and 2 (5 and 1 of 9 without WangFreitas); eps-RS~4 and 3 \\
+ & Word of the rule & partly consistent & not consistent \\
+S3 & Runs of 30 that end with a regret of at least 1 on WangFreitas & EI~27; UCB~28; Exploit~28; eps-RS~15; eps-PF~18 & EI~28; UCB (schedule)~25; Exploit~28; eps-RS~13; exact-front eps-PF~28 \\
+ & Word of the rule & partly consistent (eps-RS at exactly half, the threshold of the rule) & consistent \\
+ & The same over all 51 published runs, and the word of the rule & EI~45; UCB~45; Exploit~45; eps-RS~24; eps-PF~27; consistent & no counterpart \\
+Means & Mean log regret at $T=250$, all ten problems & EI~$-6.32$; UCB~$-4.40$; Exploit~$-4.92$; eps-RS~$-6.62$; eps-PF~$-6.92$ & EI~$-2.70$; UCB (schedule)~$-1.45$; Exploit~$-1.62$; eps-RS~$-3.02$; exact-front eps-PF~$-4.07$ \\
+ & Mean log regret at $T=250$, $d\leq2$ & EI~$-10.21$; UCB~$-8.05$; Exploit~$-7.81$; eps-RS~$-10.63$; eps-PF~$-11.15$ & EI~$-4.44$; UCB (schedule)~$-3.18$; Exploit~$-2.48$; eps-RS~$-4.65$; exact-front eps-PF~$-6.44$ \\
+ & Mean log regret at $T=250$, $d\geq6$ & EI~$-0.49$; UCB~$+1.08$; Exploit~$-0.57$; eps-RS~$-0.59$; eps-PF~$-0.57$ & EI~$-0.09$; UCB (schedule)~$+1.15$; Exploit~$-0.33$; eps-RS~$-0.57$; exact-front eps-PF~$-0.52$ \\
+\bottomrule
+\end{tabular}
+\end{table}

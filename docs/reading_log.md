@@ -244,3 +244,143 @@ of which algorithms are statistically separable.
   noted.)
 - For comparing my best strategy (UCB) against all others specifically, would
   Bonferroni–Dunn against UCB-as-control be more powerful than all-pairs Nemenyi?
+
+---
+
+## Round 2 reading (2026-11-28): practice review, HILO sources, code
+
+Entries are short. Each gives the citation, what was retrieved and read on 2026-11-28,
+a tag, and the point used. Tags: **VERIFIED** (primary text read, the relevant part
+named), **PARTIAL** (what was not read is named), **NOT RETRIEVED**. A source enters a
+document of this project only with the tag VERIFIED, or PARTIAL for a statement that
+lies inside the part read. Summaries are in `docs/practice_review.md`.
+
+### Target papers and code
+
+- De Ath, Everson, Rahat, Fieldsend (2021). Greed is Good: Exploration and
+  Exploitation Trade-offs in Bayesian Optimisation. ACM Trans. Evol. Learn. Optim.
+  1(1). doi:10.1145/3425501. Read: `literature/De Ath-Greed is Good.pdf` (author
+  version, arXiv:1911.12809v2, 49 pages), all pages as text; pages 12-16, 20, 26, 41,
+  47 also as images. **VERIFIED.** Used: Table 2 conventions (median regret, MAD with
+  no scaling constant in the text, one-sided paired Wilcoxon with Holm-Bonferroni,
+  shading), Figure 4 conventions, definitions of the methods, the locations of claims
+  C1 to C5 and S1 to S3. The text does not print the beta_t formula of UCB. It refers
+  to Theorem 2 of Srinivas et al. with a = b = 1 and delta = 0.01.
+- De Ath's released code, github.com/georgedeath/egreedy at commit 4ab1a991, local
+  clone read-only. Read: `standard_acq_funcs_minimize.py` (UCB),
+  `egreedy_acq_funcs_minimize.py` (eFront, eRandom, Exploit),
+  `acq_func_optimisers.py`, `optimizer.py`, `run_all_experiments.py`, the bounds in
+  `test_problems/synthetic_problems.py`. **VERIFIED.** Used: the beta schedule, its
+  constants and time index, the eRandom rule, the GP configuration.
+- Ament, Daulton, Eriksson, Balandat, Bakshy (2023). Unexpected Improvements to
+  Expected Improvement for Bayesian Optimization. NeurIPS 2023. arXiv:2310.20708v3.
+  Read: pages 1-10, Appendices B and D, keyword search of the whole text.
+  **VERIFIED** for experiments and reporting; **PARTIAL** for Appendices A and C
+  (skimmed). Used: 32 replicates, mean with two standard errors, optimiser
+  configuration. The paper does not cite De Ath et al. or discuss eps-greedy.
+- Srinivas, Krause, Kakade, Seeger (2010). Gaussian Process Optimization in the
+  Bandit Setting: No Regret and Experimental Design. arXiv:0912.3995v4 (9 June 2010).
+  Read: title page, Theorem 2 (page 5), the delta values of the experiments (pages 7
+  and 8). **VERIFIED** for Theorem 2; the rest of the paper was not read. Used: the
+  beta_t expression of Theorem 2, which is the expression in De Ath's code term for
+  term (D in [0, r]^d, constants a, b, delta). The experiments of this arXiv version
+  use delta = 0.1; De Ath's paper and code use delta = 0.01.
+
+### Benchmark reporting
+
+- Agarwal, Schwarzer, Castro, Courville, Bellemare (2021). Deep Reinforcement
+  Learning at the Edge of the Statistical Precipice. NeurIPS 2021. arXiv:2108.13264v4
+  (HTML). Read: abstract, Sections 2 to 5, start of 6, A.5, part of A.7, captions.
+  **VERIFIED** (A.2 to A.4 and A.6 not read). Used: stratified bootstrap, probability
+  of improvement, the warning about per-task intervals at 30 runs.
+- Hvarfner, Hellsten, Nardi (2024). Vanilla Bayesian Optimization Performs Great in
+  High Dimensions. ICML 2024. arXiv:2402.02229v5 (HTML). Read: Section 6, captions,
+  Tables 1-2, A.1. **VERIFIED** for the experimental reporting (Sections 1 to 5 not
+  read). Used: initial-design marker in plots. The dimension-scaled lengthscale prior
+  that BoTorch adopts as its default is attributed to this paper by the installed
+  BoTorch 0.17.2 source (`get_covar_module_with_dim_scaled_prior` docstring), which
+  was read directly; the derivation in Sections 1 to 5 of the paper was not.
+- Papenmeier, Poloczek, Nardi (2025). Understanding High-Dimensional Bayesian
+  Optimization. ICML 2025, PMLR 267. arXiv:2502.09198v2 (HTML). Read: Section 4,
+  captions, Tables 1-4, C.1, C.3, Appendix D. **VERIFIED.**
+- Turner, Eriksson, McCourt, Kiili, Laaksonen, Xu, Guyon (2021). Bayesian
+  Optimization is Superior to Random Search for Machine Learning Hyperparameter
+  Tuning: Analysis of the Black-Box Optimization Challenge 2020. PMLR 133:3-26.
+  arXiv:2104.10201v2 (HTML). Read: Sections 3.2-3.4, 4.1, Appendix B, Tables 1-3.
+  **VERIFIED.** Used: within-problem bootstrap.
+- Eriksson, Pearce, Gardner, Turner, Poloczek (2019). Scalable Global Optimization
+  via Local Bayesian Optimization. NeurIPS 2019. arXiv:1910.01739v4 (HTML). Read:
+  opening of Section 3, Appendix A, captions. **PARTIAL.** Not cited.
+
+### Replication studies
+
+- Kirsch (2023). Does "Deep Learning on a Data Diet" reproduce? Overall yes, but
+  GraNd at Initialization does not. TMLR 09/2023. Read: arXiv:2303.14753v1, whole
+  preprint. **PARTIAL** (version of record not read).
+- Abdel Sadek, Nulli, Velja, Vincenti (2024). "Explaining RL Decisions with
+  Trajectories": A Reproducibility Study. TMLR 05/2024. Read: arXiv:2411.07200,
+  abstract, Sections 1-5, Table 4. **VERIFIED** (appendices not read).
+- Harvey, Petrov, Hughes (2024). Transfer Learning with Informative Priors: Simple
+  Baselines Better than Previously Reported. TMLR 05/2024. Read: arXiv:2405.15583,
+  abstract, Sections 1-5, Appendix B. **VERIFIED** (Appendices C to F not read).
+- Ahmed, Samuel (2022). [Re] Nondeterminism and Instability in Neural Network
+  Optimization. ReScience C 8(2) #1. doi:10.5281/zenodo.6574623. Read: whole paper.
+  **VERIFIED.**
+- TMLR editorial policies, certifications (jmlr.org/tmlr/editorial-policies.html).
+  **VERIFIED.** ML Reproducibility Challenge 2022 task page (archived copy).
+  **VERIFIED.** ML Reproducibility Challenge 2020 report template (third-party
+  mirror). **PARTIAL.**
+
+### Human-in-the-loop optimisation
+
+- Liao, Belo, Moon, Steimle, Feit (2026). Efficient Human-in-the-Loop Optimization
+  via Priors Learned from User Models. CHI 2026. doi:10.1145/3772318.3791976.
+  arXiv:2510.07754v2 (HTML). Read: abstract, most of Section 1, Sections 3 to 5.8,
+  part of 6, Appendices A to B.1. **VERIFIED.** Used: 10 iterations per method and 20
+  in the data-collection phase [5.7.1, 5.5.1]; two parameters, key width and height
+  [5.3]; EI mixed with a learned acquisition [4.4 to 4.7]; no measured noise for real
+  users, simulator noise only [5.2]; remarks on poor early designs [1, 5.8.3].
+- Chan, Liao, Mo, Dudley, Cheng, Kristensson, Oulasvirta (2022). Investigating
+  Positive and Negative Qualities of Human-in-the-Loop Optimization for Designing
+  Interaction Techniques. CHI 2022. doi:10.1145/3491102.3501850. arXiv:2204.07641
+  (HTML). Read: Sections 3.2, 4, 5.1.1, 5.1.2, 5.1.4, 5.2, 6. **VERIFIED** (5.1.3 not
+  read). Used: 40 evaluations per designer, the first 10 random, 36 trials each [4.3,
+  4.2.2]; four parameters [Table 1]; two objectives, means over trials [3.2.3]; final
+  designs re-measured separately [4.4]; designers' reactions to worse proposals [5.2].
+- Dudley, Jacques, Kristensson (2019). Crowdsourcing Interface Feature Design with
+  Bayesian Optimization. CHI 2019. doi:10.1145/3290605.3300482. Read: accepted version
+  from the University of Cambridge repository, abstract, most of Section 4, Sections
+  5 to 10. **VERIFIED** (Sections 2, 3 and the start of 4 not read). Used: 10 tasks per
+  worker, batches of 20 workers and 200 observations [5]; five parameters [4, 5]; task
+  time scaled under an assumed log-normal sd of about 0.7 [4]; noise variance fitted
+  as a hyperparameter [4]; EI [4].
+- Kim, Ding, Malcolm, Speeckaert, Siviy, Walsh, Kuindersma (2017). Human-in-the-loop
+  Bayesian optimization of wearable device parameters. PLoS ONE 12(9):e0184054.
+  doi:10.1371/journal.pone.0184054. Read: all text on the publisher page.
+  **VERIFIED** (Table 1 and figures, which are images, not read). Used: two bouts of
+  10 iterations, 20 per person, including 3 initial points [2.1.2]; one parameter; noise variance refitted
+  each iteration [2.3.2]; EI; error against a grid-search optimum [3].
+- Kadner, Keller, Rothkopf (2021). AdaptiFont: Increasing Individuals' Reading Speed
+  with a Generative Font Model and Bayesian Optimization. CHI 2021.
+  doi:10.1145/3411764.3445140. arXiv:2104.10741v1 (HTML). Read: Sections 2.5, 3.3,
+  3.4, 4, 5. **VERIFIED.** Used: 95 fonts per participant, 10 random initial [3.4.3];
+  three parameters; pooled reading-speed SD, which mixes design effects with noise
+  [4.1]; small fixed noise parameter; UCB with kappa = 5 [3.4.3]; unreadable fonts
+  among the proposals.
+- Koyama, Sato, Goto (2020). Sequential Gallery for Interactive Visual Design
+  Optimization. ACM Trans. Graph. 39(4):88. doi:10.1145/3386569.3392444.
+  arXiv:2005.04107 (HTML). Read: Sections 3.2, 5.4, 5.5, 6.1, 7.2, parts of 7.1.4 and
+  8. **VERIFIED** (5.1 to 5.3 and Appendix A not read). Used: 15 plane-search queries
+  per task [7.2]; 12 parameters [6]; EI extended to planes [5.5].
+- Xu, Liu, Chen, Yu, Yan, Yang, Zhou, Yang (2023). Reducing the muscle activity of
+  walking using a portable hip exoskeleton based on human-in-the-loop optimization.
+  Front. Bioeng. Biotechnol. 11:1006326. doi:10.3389/fbioe.2023.1006326. Read:
+  abstract, part of Section 1, Sections 2.2 to 3.1, parts of 3.2 and 4, Section 5.
+  **VERIFIED.** Used: 61 iterations with one initial point [2.5, 2.6.2, 3.1]; four
+  parameters [Table 1]; averaging over 20-second windows [2.2]; EI [Table 1, 2.5].
+- Ding, Kim, Kuindersma, Walsh (2018). Human-in-the-loop optimization of hip
+  assistance with a soft exosuit during walking. Science Robotics 3(15):eaar5438.
+  Read: PubMed abstract only. **PARTIAL.** Not cited for any design choice.
+- Zhang et al. (2017). Human-in-the-loop optimization of exoskeleton assistance
+  during walking. Science 356(6344):1280-1284. Read: PubMed abstract only.
+  **PARTIAL.** Not cited for any design choice.

@@ -1,0 +1,41 @@
+\begin{table}[p]
+\centering
+\caption{Round 3, problems with $d\geq6$: median regret (unscaled MAD) at $T=250$ under the gradient-based optimiser for the surrogate variants of Section~\ref{sec:r3}. The last two columns are the published runs of De~Ath et al., recomputed with this study's reference optimum. The arm eps-RS is set beside their eRandom, and the gradient-side eps-PF (front over the candidate pool) beside their eFront. LogEI and UCB ($\beta=2$) have no counterpart in their runs. No cell of these problems failed. Post hoc.}
+\label{tab:r3-medians-highd}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llrrrr}
+\toprule
+Problem & Arm & inferred noise & fixed noise & their runs 1--30 & their 51 runs \\
+\midrule
+Hartmann6Log & Exploit & $1.4\mathrm{e}{-2}$ ($1.2\mathrm{e}{-2}$) & $3.8\mathrm{e}{-3}$ ($3.5\mathrm{e}{-3}$) & $7.3\mathrm{e}{-4}$ ($5.0\mathrm{e}{-4}$) & $6.4\mathrm{e}{-4}$ ($3.9\mathrm{e}{-4}$) \\
+ & EI & $6.6\mathrm{e}{-3}$ ($4.1\mathrm{e}{-3}$) & $6.6\mathrm{e}{-3}$ ($1.8\mathrm{e}{-3}$) & $1.1\mathrm{e}{-3}$ ($4.4\mathrm{e}{-4}$) & $1.1\mathrm{e}{-3}$ ($4.5\mathrm{e}{-4}$) \\
+ & eps-RS & $4.2\mathrm{e}{-3}$ ($2.9\mathrm{e}{-3}$) & $3.1\mathrm{e}{-4}$ ($2.3\mathrm{e}{-4}$) & $5.6\mathrm{e}{-4}$ ($3.0\mathrm{e}{-4}$) & $5.1\mathrm{e}{-4}$ ($2.4\mathrm{e}{-4}$) \\
+ & eps-PF & $4.0\mathrm{e}{-3}$ ($3.2\mathrm{e}{-3}$) & $3.5\mathrm{e}{-4}$ ($2.6\mathrm{e}{-4}$) & $9.7\mathrm{e}{-4}$ ($4.3\mathrm{e}{-4}$) & $7.7\mathrm{e}{-4}$ ($3.3\mathrm{e}{-4}$) \\
+ & LogEI & $4.1\mathrm{e}{-3}$ ($3.0\mathrm{e}{-3}$) & $4.6\mathrm{e}{-4}$ ($2.7\mathrm{e}{-4}$) & -- & -- \\
+ & UCB ($\beta=2$) & $1.5\mathrm{e}{-3}$ ($1.3\mathrm{e}{-3}$) & $1.2\mathrm{e}{-4}$ ($7.6\mathrm{e}{-5}$) & -- & -- \\
+\addlinespace[2pt]
+GSobolLog & Exploit & $2.83$ ($0.82$) & $2.71$ ($0.52$) & $5.20$ ($1.10$) & $5.27$ ($1.08$) \\
+ & EI & $8.71$ ($0.96$) & $3.64$ ($0.47$) & $7.11$ ($1.04$) & $7.15$ ($1.07$) \\
+ & eps-RS & $3.64$ ($0.92$) & $3.06$ ($0.53$) & $5.81$ ($1.06$) & $5.13$ ($1.26$) \\
+ & eps-PF & $3.51$ ($0.86$) & $3.09$ ($0.50$) & $4.75$ ($1.15$) & $5.06$ ($0.92$) \\
+ & LogEI & $8.26$ ($0.88$) & $3.31$ ($0.36$) & -- & -- \\
+ & UCB ($\beta=2$) & $4.34$ ($0.95$) & $4.37$ ($0.63$) & -- & -- \\
+\addlinespace[2pt]
+RosenbrockLog & Exploit & $3.28$ ($0.20$) & $3.41$ ($0.20$) & $4.55$ ($0.44$) & $4.54$ ($0.42$) \\
+ & EI & $8.31$ ($1.05$) & $4.39$ ($0.22$) & $6.82$ ($0.55$) & $6.62$ ($0.44$) \\
+ & eps-RS & $3.41$ ($0.20$) & $3.41$ ($0.23$) & $4.75$ ($0.49$) & $4.75$ ($0.53$) \\
+ & eps-PF & $3.49$ ($0.35$) & $3.60$ ($0.40$) & $4.68$ ($0.35$) & $4.64$ ($0.42$) \\
+ & LogEI & $7.06$ ($0.43$) & $4.10$ ($0.17$) & -- & -- \\
+ & UCB ($\beta=2$) & $4.00$ ($0.25$) & $4.27$ ($0.35$) & -- & -- \\
+\addlinespace[2pt]
+StyblinskiTangLog & Exploit & $2.07$ ($0.25$) & $2.05$ ($0.25$) & $1.82$ ($0.25$) & $1.82$ ($0.25$) \\
+ & EI & $1.94$ ($0.18$) & $1.91$ ($0.19$) & $2.35$ ($0.14$) & $2.34$ ($0.19$) \\
+ & eps-RS & $2.06$ ($0.24$) & $2.05$ ($0.22$) & $1.60$ ($0.22$) & $1.61$ ($0.21$) \\
+ & eps-PF & $2.07$ ($0.20$) & $2.05$ ($0.24$) & $1.63$ ($0.20$) & $1.53$ ($0.30$) \\
+ & LogEI & $1.83$ ($0.23$) & $1.60$ ($0.22$) & -- & -- \\
+ & UCB ($\beta=2$) & $1.50$ ($0.32$) & $1.51$ ($0.29$) & -- & -- \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\end{table}

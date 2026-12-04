@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Median regret at $T=250$ on the six problems with $d\leq2$, gradient-based optimiser. Inferred: the surrogate of the earlier sections, which infers the noise. Fixed: the same surrogate with the noise variance fixed at $10^{-6}$ in raw units. Their settings: the surrogate settings of their released code (Appendix~\ref{app:r3}). Their runs: the published runs 1 to 30 of De~Ath et al., which share the initial designs of our 30 seeds. $\dagger$: EI with BoTorch's default restart rule and fixed noise (round 4); the other EI columns use the rule that was run. Regret definition and reference optimum are ours. Each entry uses the complete cells of its column. Failed cells, as seeds of 30: EI (as run) on BraninForrester (2); EI (default rule) on BraninForrester (2), Branin (3) and Cosines (5). Post hoc, rounds 3 and 4.}
+\label{tab:r3-main}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr@{\hskip 10pt}rrrrr}
+\toprule
+ & \multicolumn{4}{c}{Exploit} & \multicolumn{5}{c}{EI} \\
+Problem & inferred & fixed & their settings & their runs & inferred & fixed & fixed$^{\dagger}$ & their settings & their runs \\
+\midrule
+WangFreitas & $2.00$ & $2.00$ & $2.00$ & $2.00$ & $2.00$ & $6.7\mathrm{e}{-4}$ & $4.7\mathrm{e}{-5}$ & $2.9\mathrm{e}{-8}$ & $2.00$ \\
+BraninForrester & $4.9\mathrm{e}{-2}$ & $2.0\mathrm{e}{-5}$ & $7.2\mathrm{e}{-5}$ & $8.1\mathrm{e}{-6}$ & $1.2\mathrm{e}{-4}$ & $2.6\mathrm{e}{-5}$ & $1.0\mathrm{e}{-6}$ & $1.2\mathrm{e}{-4}$ & $6.4\mathrm{e}{-6}$ \\
+Branin & $4.9\mathrm{e}{-3}$ & $1.4\mathrm{e}{-5}$ & $7.6\mathrm{e}{-5}$ & $3.0\mathrm{e}{-6}$ & $2.3\mathrm{e}{-5}$ & $1.7\mathrm{e}{-5}$ & $4.4\mathrm{e}{-7}$ & $8.1\mathrm{e}{-6}$ & $3.5\mathrm{e}{-6}$ \\
+Cosines & $4.5\mathrm{e}{-2}$ & $5.4\mathrm{e}{-6}$ & $0.21$ & $0.21$ & $1.2\mathrm{e}{-2}$ & $6.7\mathrm{e}{-3}$ & $5.5\mathrm{e}{-3}$ & $1.2\mathrm{e}{-4}$ & $6.6\mathrm{e}{-6}$ \\
+GoldsteinPriceLog & $2.30$ & $1.15$ & $3.0\mathrm{e}{-4}$ & $1.6\mathrm{e}{-6}$ & $3.1\mathrm{e}{-2}$ & $9.6\mathrm{e}{-3}$ & $4.2\mathrm{e}{-3}$ & $4.0\mathrm{e}{-3}$ & $2.4\mathrm{e}{-6}$ \\
+SixHumpCamelLog & $2.09$ & $1.08$ & $1.9\mathrm{e}{-4}$ & $3.4\mathrm{e}{-5}$ & $4.23$ & $2.57$ & $2.45$ & $0.74$ & $8.6\mathrm{e}{-5}$ \\
+\bottomrule
+\end{tabular}
+\end{table}

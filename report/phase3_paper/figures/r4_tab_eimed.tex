@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Round 4: median regret of EI at $T=250$ on the ten problems under the gradient-based optimiser, with each restart rule and noise treatment, beside their published runs 1 to 30 and all 51. Default rule: BoTorch's default restart rule for EI (round 3 with inferred noise, round 4 with fixed noise). The last column says where the median of EI with the default rule and fixed noise is more than ten times that of their runs 1 to 30 (above) or less than a tenth of it (below). One regret definition and reference optimum, ours. Under the failure rule 10 of the 300 cells of EI with the default rule failed (BraninForrester, 2 of 30 seeds; Branin, 3 of 30 seeds; Cosines, 5 of 30 seeds). Each entry uses the complete cells of its column. Post hoc.}
+\label{tab:r4-eimed}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrrl}
+\toprule
+ & \multicolumn{2}{c}{Inferred noise} & \multicolumn{2}{c}{Fixed noise} & \multicolumn{2}{c}{Their runs} & \\
+Problem & as run & default rule & as run & default rule & 1--30 & all 51 & Factor of ten \\
+\midrule
+WangFreitas & $2.00$ & $2.00$ & $6.7\mathrm{e}{-4}$ & $4.7\mathrm{e}{-5}$ & $2.00$ & $2.00$ & below \\
+BraninForrester & $1.2\mathrm{e}{-4}$ & $6.0\mathrm{e}{-5}$ & $2.6\mathrm{e}{-5}$ & $1.0\mathrm{e}{-6}$ & $6.4\mathrm{e}{-6}$ & $4.0\mathrm{e}{-6}$ &  \\
+Branin & $2.3\mathrm{e}{-5}$ & $4.2\mathrm{e}{-5}$ & $1.7\mathrm{e}{-5}$ & $4.4\mathrm{e}{-7}$ & $3.5\mathrm{e}{-6}$ & $4.1\mathrm{e}{-6}$ &  \\
+Cosines & $1.2\mathrm{e}{-2}$ & $1.2\mathrm{e}{-2}$ & $6.7\mathrm{e}{-3}$ & $5.5\mathrm{e}{-3}$ & $6.6\mathrm{e}{-6}$ & $6.3\mathrm{e}{-6}$ & above \\
+GoldsteinPriceLog & $3.1\mathrm{e}{-2}$ & $1.4\mathrm{e}{-2}$ & $9.6\mathrm{e}{-3}$ & $4.2\mathrm{e}{-3}$ & $2.4\mathrm{e}{-6}$ & $2.7\mathrm{e}{-6}$ & above \\
+SixHumpCamelLog & $4.23$ & $3.99$ & $2.57$ & $2.45$ & $8.6\mathrm{e}{-5}$ & $1.1\mathrm{e}{-4}$ & above \\
+Hartmann6Log & $6.6\mathrm{e}{-3}$ & $4.5\mathrm{e}{-3}$ & $6.6\mathrm{e}{-3}$ & $4.9\mathrm{e}{-3}$ & $1.1\mathrm{e}{-3}$ & $1.1\mathrm{e}{-3}$ &  \\
+GSobolLog & $8.71$ & $8.38$ & $3.64$ & $3.41$ & $7.11$ & $7.15$ &  \\
+RosenbrockLog & $8.31$ & $7.32$ & $4.39$ & $4.38$ & $6.82$ & $6.62$ &  \\
+StyblinskiTangLog & $1.94$ & $2.01$ & $1.91$ & $2.06$ & $2.35$ & $2.34$ &  \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,341 @@
+{
+ "protocol": "docs/posthoc_protocol_r4.md@exp16-protocol",
+ "note": "pilot cells use seed 900 and are never analysed",
+ "n_declared": 5,
+ "n_files": 5,
+ "n_runner_errors": 0,
+ "n_failed": 0,
+ "cells": [
+  {
+   "problem": "Branin",
+   "variant": "j3_a",
+   "strategy_class": "EIDefaultSeeding",
+   "status": "complete",
+   "n_evaluated": 250,
+   "n_failed_attempts": 0,
+   "wall_time_s": 23.205,
+   "torch_threads": 4,
+   "jitter_max": 0.0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "noise_std_units": {
+    "50": 3.310272559084422e-10,
+    "100": 4.022248156867846e-10,
+    "250": 3.7655526586501434e-10
+   },
+   "noise_std_units_range_J1a_same_problem": {
+    "50": [
+     2.2282596927067783e-10,
+     3.856945599559963e-08
+    ],
+    "100": [
+     2.435160895826131e-10,
+     7.580780770734079e-08
+    ],
+    "250": [
+     2.8810701128022373e-10,
+     1.8760830840993827e-07
+    ]
+   },
+   "floor": [
+    "lowered"
+   ],
+   "seeding": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+   "fallback_recorded": false,
+   "n_fallback_iterations": null,
+   "first_fallback_n_obs": null,
+   "n_calls": null,
+   "checks": {
+    "likelihood_fixed_noise": true,
+    "effective_noise_as_J1a": true,
+    "seeding_string_equals_J3": true,
+    "stored_values_finite": true
+   }
+  },
+  {
+   "problem": "Branin",
+   "variant": "j3_b",
+   "strategy_class": "EIDefaultSeeding",
+   "status": "complete",
+   "n_evaluated": 250,
+   "n_failed_attempts": 1,
+   "wall_time_s": 25.172,
+   "torch_threads": 4,
+   "jitter_max": 0.0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "noise_std_units": {
+    "50": 3.310272559084422e-10,
+    "100": 4.518596000933679e-10,
+    "250": 4.5000129513469326e-10
+   },
+   "noise_std_units_range_J1a_same_problem": {
+    "50": [
+     2.2282596927067783e-10,
+     3.856945599559963e-08
+    ],
+    "100": [
+     2.435160895826131e-10,
+     7.580780770734079e-08
+    ],
+    "250": [
+     2.8810701128022373e-10,
+     1.8760830840993827e-07
+    ]
+   },
+   "floor": [
+    "lowered"
+   ],
+   "seeding": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+   "fallback_recorded": false,
+   "n_fallback_iterations": null,
+   "first_fallback_n_obs": null,
+   "n_calls": null,
+   "checks": {
+    "likelihood_fixed_noise": true,
+    "effective_noise_as_J1a": true,
+    "seeding_string_equals_J3": true,
+    "stored_values_finite": true
+   }
+  },
+  {
+   "problem": "Branin",
+   "variant": "rec",
+   "strategy_class": "EIDefaultSeedingRecorded",
+   "status": "complete",
+   "n_evaluated": 250,
+   "n_failed_attempts": 1,
+   "wall_time_s": 24.505,
+   "torch_threads": 4,
+   "jitter_max": 0.0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "noise_std_units": {
+    "50": 3.310272559084422e-10,
+    "100": 3.949018272334013e-10,
+    "250": 3.404188835259509e-10
+   },
+   "noise_std_units_range_J1a_same_problem": {
+    "50": [
+     2.2282596927067783e-10,
+     3.856945599559963e-08
+    ],
+    "100": [
+     2.435160895826131e-10,
+     7.580780770734079e-08
+    ],
+    "250": [
+     2.8810701128022373e-10,
+     1.8760830840993827e-07
+    ]
+   },
+   "floor": [
+    "lowered"
+   ],
+   "seeding": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+   "fallback_recorded": true,
+   "n_fallback_iterations": 176,
+   "first_fallback_n_obs": 42,
+   "n_calls": 246,
+   "checks": {
+    "likelihood_fixed_noise": true,
+    "effective_noise_as_J1a": true,
+    "seeding_string_equals_J3": true,
+    "stored_values_finite": true
+   }
+  },
+  {
+   "problem": "GSobolLog",
+   "variant": "j3_a",
+   "strategy_class": "EIDefaultSeeding",
+   "status": "complete",
+   "n_evaluated": 250,
+   "n_failed_attempts": 0,
+   "wall_time_s": 50.176,
+   "torch_threads": 4,
+   "jitter_max": 0.0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "noise_std_units": {
+    "50": 6.246921887178564e-08,
+    "100": 4.563144053986779e-08,
+    "250": 5.041038454834472e-08
+   },
+   "noise_std_units_range_J1a_same_problem": {
+    "50": [
+     2.973243334635795e-08,
+     1.2044204046360067e-07
+    ],
+    "100": [
+     2.600745485654501e-08,
+     1.0150630247362384e-07
+    ],
+    "250": [
+     2.4538592639922196e-08,
+     6.225362958859189e-08
+    ]
+   },
+   "floor": [
+    "lowered"
+   ],
+   "seeding": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+   "fallback_recorded": false,
+   "n_fallback_iterations": null,
+   "first_fallback_n_obs": null,
+   "n_calls": null,
+   "checks": {
+    "likelihood_fixed_noise": true,
+    "effective_noise_as_J1a": true,
+    "seeding_string_equals_J3": true,
+    "stored_values_finite": true
+   }
+  },
+  {
+   "problem": "GSobolLog",
+   "variant": "rec",
+   "strategy_class": "EIDefaultSeedingRecorded",
+   "status": "complete",
+   "n_evaluated": 250,
+   "n_failed_attempts": 0,
+   "wall_time_s": 41.914,
+   "torch_threads": 4,
+   "jitter_max": 0.0,
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "noise_std_units": {
+    "50": 6.246921887178564e-08,
+    "100": 3.9346851334801714e-08,
+    "250": 4.6843580056515935e-08
+   },
+   "noise_std_units_range_J1a_same_problem": {
+    "50": [
+     2.973243334635795e-08,
+     1.2044204046360067e-07
+    ],
+    "100": [
+     2.600745485654501e-08,
+     1.0150630247362384e-07
+    ],
+    "250": [
+     2.4538592639922196e-08,
+     6.225362958859189e-08
+    ]
+   },
+   "floor": [
+    "lowered"
+   ],
+   "seeding": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+   "fallback_recorded": true,
+   "n_fallback_iterations": 0,
+   "first_fallback_n_obs": null,
+   "n_calls": 230,
+   "checks": {
+    "likelihood_fixed_noise": true,
+    "effective_noise_as_J1a": true,
+    "seeding_string_equals_J3": true,
+    "stored_values_finite": true
+   }
+  }
+ ],
+ "j1a_reference": {
+  "Branin": {
+   "n_complete_cells": 120,
+   "max_relative_deviation_of_raw_noise": 0.0,
+   "floors": [
+    "lowered"
+   ],
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "noise_std_units_range": {
+    "50": [
+     2.2282596927067783e-10,
+     3.856945599559963e-08
+    ],
+    "100": [
+     2.435160895826131e-10,
+     7.580780770734079e-08
+    ],
+    "250": [
+     2.8810701128022373e-10,
+     1.8760830840993827e-07
+    ]
+   }
+  },
+  "GSobolLog": {
+   "n_complete_cells": 120,
+   "max_relative_deviation_of_raw_noise": 2.1175823681357508e-16,
+   "floors": [
+    "lowered"
+   ],
+   "likelihood_classes": [
+    "FixedNoiseGaussianLikelihood"
+   ],
+   "noise_std_units_range": {
+    "50": [
+     2.973243334635795e-08,
+     1.2044204046360067e-07
+    ],
+    "100": [
+     2.600745485654501e-08,
+     1.0150630247362384e-07
+    ],
+    "250": [
+     2.4538592639922196e-08,
+     6.225362958859189e-08
+    ]
+   }
+  }
+ },
+ "j3_seeding_strings": {
+  "optimize_acqf default: initialize_q_batch_nonneg, redraw active": 300
+ },
+ "leading_agreement": {
+  "Branin": {
+   "n_j3a_j3b": 64,
+   "n_rec_j3a": 80,
+   "n_rec_j3b": 64,
+   "n_evaluations": 250,
+   "passed": true
+  },
+  "GSobolLog": {
+   "n_rec_j3a": 64,
+   "n_evaluations": 250,
+   "note": "reported; the check is the one on Branin"
+  }
+ },
+ "checks": {
+  "likelihood_fixed_noise": true,
+  "effective_noise_as_J1a": true,
+  "seeding_string_equals_J3": true,
+  "stored_values_finite": true,
+  "recording_agrees_with_J3_class": true
+ },
+ "wall_time_s_by_problem": {
+  "Branin": 24.505,
+  "GSobolLog": 46.045
+ },
+ "decision": {
+  "recording": "kept",
+  "rule": "kept if the recording class agrees with a J3-class run on at least as many leading evaluations as the two J3-class runs agree with each other",
+  "decided_at": "2026-11-29 18:54:17"
+ },
+ "ready_for_production": true,
+ "versions": {
+  "python": "3.11.15",
+  "torch": "2.12.0",
+  "botorch": "0.17.2",
+  "gpytorch": "1.15.2",
+  "numpy": "2.4.6"
+ }
+}

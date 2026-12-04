@@ -1,0 +1,108 @@
+{
+ "config": {
+  "arms": [
+   "UCBschedNSGA2",
+   "epsRSNSGA2",
+   "UCBsched"
+  ],
+  "arm_acq": {
+   "UCBschedNSGA2": "UCB-theorem2",
+   "epsRSNSGA2": "eps-RS",
+   "UCBsched": "UCB-theorem2"
+  },
+  "arm_optimizer": {
+   "UCBschedNSGA2": "nsga",
+   "epsRSNSGA2": "nsga",
+   "UCBsched": "grad"
+  },
+  "problems": [
+   "WangFreitas",
+   "BraninForrester",
+   "Branin",
+   "Cosines",
+   "GoldsteinPriceLog",
+   "SixHumpCamelLog",
+   "Hartmann6Log",
+   "Ackley8",
+   "GSobolLog",
+   "RosenbrockLog",
+   "StyblinskiTangLog"
+  ],
+  "n_seeds": 30,
+  "T_total": 250,
+  "posthoc_protocol": "docs/posthoc_protocol_r2.md@cd3b9f7",
+  "versions": {
+   "python": "3.11.15",
+   "torch": "2.12.0",
+   "botorch": "0.17.2",
+   "gpytorch": "1.15.2",
+   "numpy": "2.4.6",
+   "pymoo": "0.6.1.6"
+  }
+ },
+ "gates": {
+  "arms": [
+   "UCBschedNSGA2",
+   "epsRSNSGA2",
+   "UCBsched"
+  ],
+  "a_file_count": {
+   "n_files": 990,
+   "expected": 990,
+   "n_missing": 0,
+   "n_wrong_length": 0,
+   "passed": true
+  },
+  "b_finite_finals": {
+   "n_nonfinite_final": 0,
+   "bad_runs": [],
+   "passed": true
+  },
+  "c_paired_designs_all_cells": {
+   "n_cells_checked": 990,
+   "n_mismatches": 0,
+   "mismatches": [],
+   "passed": true
+  },
+  "d_versions": {
+   "recorded_versions": {
+    "python": "3.11.15",
+    "torch": "2.12.0",
+    "botorch": "0.17.2",
+    "gpytorch": "1.15.2",
+    "numpy": "2.4.6",
+    "pymoo": "0.6.1.6"
+   },
+   "n_version_mismatch": 0,
+   "n_protocol_or_probe_mismatch": 0,
+   "passed": true
+  },
+  "e_negative_clips": {
+   "n_negative_clips": 0,
+   "note": "reported; not a pass criterion"
+  },
+  "all_passed": true,
+  "passed": true
+ },
+ "manifest": {
+  "n_files": 990,
+  "sha256_of_listing": "09e7f4711e02b56ea5ed1b71fb37d5bb71811fa982d239db30c34a2f5af9859c"
+ },
+ "wall_time_s": {
+  "UCBschedNSGA2": {
+   "mean": 165.80501515151514,
+   "median": 70.769,
+   "total_h": 15.198793055555555
+  },
+  "epsRSNSGA2": {
+   "mean": 165.95978181818182,
+   "median": 61.3155,
+   "total_h": 15.21298
+  },
+  "UCBsched": {
+   "mean": 38.52575454545455,
+   "median": 22.444499999999998,
+   "total_h": 3.5315275
+  }
+ }
+}

@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Facts about the released code of De~Ath et al.\ (repository \texttt{georgedeath/egreedy}, commit \texttt{4ab1a991}) on which this paper relies beyond the four confirmed findings. We read them from the code. They were not put to the authors. The stored BraninForrester value appears, without comment, in the notes the first author read; that it is rounded was not raised.}
+\label{tab:r2-impl}
+\footnotesize
+\begin{tabular}{@{}p{0.52\textwidth}p{0.43\textwidth}@{}}
+\toprule
+Fact & File and line \\
+\midrule
+EI, UCB and Exploit return the member of the NSGA-II $(\mu,\sigma)$ front with the best acquisition value. eFront and eRandom build the same front and take their exploit step from it. PI does not use the front. & \texttt{acq\_func\_optimisers.py}, classes at lines 88, 100 and 176; eFront at 121, eRandom at 135; PI at 189 \\
+\addlinespace[2pt]
+Exploit step of eFront and eRandom: the front member with the best posterior mean. & \texttt{egreedy\_acq\_funcs\_minimize.py}, lines 50 and 98 \\
+\addlinespace[2pt]
+Front: the non-dominated subset of the archive of points the optimiser evaluated, an archive sized for $5000d$ evaluations. & \texttt{nsga2\_pareto\_front.py}, lines 107 to 109, 122 to 123 and 137; \texttt{optimizer.py}, line 174 (budget $5000d$) \\
+\addlinespace[2pt]
+Surrogate: GPy regression with a Mat\'ern-5/2 kernel without ARD, no output normaliser, Gaussian noise fixed at $10^{-6}$, ten restarts. A footnote of their paper (p.~11) says the observations are standardised as part of the GP modelling; we did not find that step in the released code. & \texttt{optimizer.py}, lines 263 to 273 \\
+\addlinespace[2pt]
+UCB: $\beta_t$ of Theorem~2 of \citet{srinivas2010gpucb} with $a=b=1$, $\delta=0.01$, $t$ the number of evaluations so far plus one, and $r$ the longest side of the problem's box. & \texttt{standard\_acq\_funcs\_minimize.py}, lines 113, 170, 176 to 182; \texttt{acq\_func\_optimisers.py}, line 114 \\
+\addlinespace[2pt]
+Stored optimum of BraninForrester: $-16.64402$, five decimals. & \texttt{test\_problems/synthetic\_problems.py}, line 175 \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\end{table}

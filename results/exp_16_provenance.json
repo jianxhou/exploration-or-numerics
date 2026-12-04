@@ -1,0 +1,71 @@
+{
+ "freeze": {
+  "commit": "fccc28a",
+  "date": "2026-06-23"
+ },
+ "events": [
+  {
+   "event": "Round-4 protocol (job, pilot, gates, analyses, rules with their sentences)",
+   "commit": "fe84b5c",
+   "date": "2026-11-29",
+   "state": "no round-4 cell; results of rounds 1 to 3 visible, with the fixed-noise comparisons that need no new cell",
+   "day": 159
+  },
+  {
+   "event": "Round-4 runner and the class that records the initialiser's fallback",
+   "commit": "061175f",
+   "date": "2026-11-29",
+   "state": "no round-4 cell",
+   "day": 159
+  },
+  {
+   "event": "Pilot summary with the decision to keep the fallback record",
+   "commit": "d50d6e7",
+   "date": "2026-11-29",
+   "state": "pilot cells only (seed 900, never analysed); counts, timing, noise record and identity of inputs read",
+   "day": 159
+  },
+  {
+   "event": "Round-4 analysis script",
+   "commit": "26b4403",
+   "date": "2026-11-29",
+   "state": "no production cell read",
+   "day": 159
+  },
+  {
+   "event": "Round-4 analysis output on round-3 cells (comparisons with LogEI, probe record, check of the numbers already seen)",
+   "commit": "2ff8fcb",
+   "date": "2026-11-29",
+   "state": "no production cell read",
+   "day": 159
+  },
+  {
+   "event": "Cells of EI with BoTorch's default restart rule and fixed noise (300) complete, gates passed",
+   "commit": "edfa7b7",
+   "date": "2026-11-29",
+   "state": "job enters the analysis",
+   "day": 159
+  },
+  {
+   "event": "First round-4 analysis output with the new cells",
+   "commit": "2f323ad",
+   "date": "2026-11-29",
+   "state": "analyses with the new arm first computed",
+   "day": 159
+  },
+  {
+   "event": "Protocol amendment R4-A1 (wording beside the rule sentences corrected; leave-one-problem-out values and a bound for the failed cells added)",
+   "commit": "5bde5cb",
+   "date": "2026-11-29",
+   "state": "results of the new cells and one cold read seen, with the values its readers had computed",
+   "day": 159
+  },
+  {
+   "event": "Round-4 sensitivity output of the amendment (one problem left out, failed cells carried forward)",
+   "commit": "7a6ac48",
+   "date": "2026-11-29",
+   "state": "computed after the amendment",
+   "day": 159
+  }
+ ]
+}

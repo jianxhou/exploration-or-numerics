@@ -1,0 +1,31 @@
+\begin{table}[t]
+\centering
+\caption{Round 4: eps-PF, eps-RS, UCB ($\beta=2$) and Exploit, each minus LogEI, in mean log regret at $T=50$ with fixed noise, gradient-based optimiser, paired by seed. All cells are those of round 3. Problem rows give the 95\% interval over seeds. Group rows give the interval over seeds and, on the line below, the interval over problems. Negative values favour the first-named arm. A seed whose cell failed in either arm is dropped from the pair. That leaves fewer than 30 pairs on Branin 29 and Cosines 29. Post hoc.}
+\label{tab:r4-vslogei-early}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllll}
+\toprule
+ & eps-PF & eps-RS & UCB & Exploit \\
+Problem or group & minus LogEI & minus LogEI & minus LogEI & minus LogEI \\
+\midrule
+WangFreitas & $+1.67$ [$+0.61$, $+2.87$] & $+1.12$ [$-0.41$, $+2.62$] & $+1.65$ [$+0.62$, $+2.87$] & $+1.75$ [$+0.71$, $+2.92$] \\
+BraninForrester & $+2.47$ [$+0.95$, $+4.28$] & $+3.19$ [$+1.14$, $+5.50$] & $+3.03$ [$+1.16$, $+5.17$] & $+5.38$ [$+3.07$, $+7.97$] \\
+Branin & $+1.42$ [$+0.63$, $+2.20$] & $+1.33$ [$+0.58$, $+2.10$] & $+1.19$ [$+0.23$, $+2.34$] & $+2.41$ [$+1.47$, $+3.33$] \\
+Cosines & $-6.13$ [$-7.61$, $-4.60$] & $-5.12$ [$-6.41$, $-3.75$] & $-0.70$ [$-1.27$, $-0.17$] & $-6.14$ [$-7.45$, $-4.74$] \\
+GoldsteinPriceLog & $-3.08$ [$-4.97$, $-1.19$] & $-2.81$ [$-4.69$, $-0.95$] & $-5.91$ [$-7.01$, $-4.68$] & $-2.13$ [$-4.13$, $-0.15$] \\
+SixHumpCamelLog & $-0.58$ [$-0.87$, $-0.28$] & $-0.52$ [$-0.90$, $-0.14$] & $-0.86$ [$-1.30$, $-0.48$] & $-0.44$ [$-0.81$, $-0.06$] \\
+Hartmann6Log & $-0.86$ [$-1.32$, $-0.40$] & $-0.95$ [$-1.58$, $-0.33$] & $-1.73$ [$-2.35$, $-1.13$] & $-0.70$ [$-1.21$, $-0.26$] \\
+GSobolLog & $+0.04$ [$-0.03$, $+0.12$] & $+0.05$ [$-0.02$, $+0.12$] & $+0.14$ [$+0.07$, $+0.21$] & $+0.05$ [$-0.04$, $+0.13$] \\
+RosenbrockLog & $-0.003$ [$-0.06$, $+0.05$] & $-0.01$ [$-0.05$, $+0.04$] & $+0.02$ [$-0.03$, $+0.08$] & $-0.03$ [$-0.09$, $+0.02$] \\
+StyblinskiTangLog & $-0.02$ [$-0.06$, $+0.02$] & $-0.05$ [$-0.09$, $-0.00$] & $+0.07$ [$+0.03$, $+0.11$] & $-0.07$ [$-0.12$, $-0.02$] \\
+\midrule
+All 10 & $-0.51$ [$-0.83$, $-0.18$] & $-0.38$ [$-0.74$, $+0.01$] & $-0.31$ [$-0.59$, $-0.00$] & $+0.01$ [$-0.37$, $+0.40$] \\
+ & \phantom{$+0.00$} [$-2.12$, $+0.83$] & \phantom{$+0.00$} [$-1.78$, $+0.89$] & \phantom{$+0.00$} [$-1.80$, $+0.96$] & \phantom{$+0.00$} [$-1.78$, $+1.74$] \\
+$d\leq2$ & $-0.71$ [$-1.24$, $-0.15$] & $-0.47$ [$-1.06$, $+0.15$] & $-0.27$ [$-0.73$, $+0.22$] & $+0.14$ [$-0.49$, $+0.77$] \\
+ & \phantom{$+0.00$} [$-3.26$, $+1.52$] & \phantom{$+0.00$} [$-2.81$, $+1.61$] & \phantom{$+0.00$} [$-2.71$, $+1.73$] & \phantom{$+0.00$} [$-2.81$, $+2.92$] \\
+$d\geq6$ & $-0.21$ [$-0.33$, $-0.10$] & $-0.24$ [$-0.40$, $-0.08$] & $-0.37$ [$-0.53$, $-0.22$] & $-0.19$ [$-0.31$, $-0.07$] \\
+ & \phantom{$+0.00$} [$-0.65$, $+0.03$] & \phantom{$+0.00$} [$-0.72$, $+0.03$] & \phantom{$+0.00$} [$-1.28$, $+0.11$] & \phantom{$+0.00$} [$-0.54$, $+0.02$] \\
+\bottomrule
+\end{tabular}
+\end{table}

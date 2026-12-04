@@ -1,0 +1,44 @@
+\begin{table}[t]
+\centering
+\caption{Round 3: fitted hyperparameters, median [interquartile range] over 30 seeds, for models fitted to 50, 100 and 250 observations. Top: the inferred noise variance of the default surrogate in the control re-run, in standardised units (std., lower bound $10^{-4}$) and in raw units of the objective. Bottom: the effective noise variance of the fixed-noise surrogate in standardised units, for one problem of each dimension and the second control problem. Last block: the geometric mean over inputs of the fitted lengthscales, in unit-cube units, for the control problems with inferred noise (control re-run) and with fixed noise. With their settings the one lengthscale is divided by the geometric mean of the side lengths of the box, and the signal variance (signal var.) is in squared raw units. Post hoc.}
+\label{tab:r3-hyper}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{llllll}
+\toprule
+Problem & Arm & Quantity & 50 & 100 & 250 \\
+\midrule
+Branin & Exploit & inferred, std. & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] \\
+ & & inferred, raw & $2.3\mathrm{e}{-2}$ [$1.1\mathrm{e}{-2}$, $5.5\mathrm{e}{-2}$] & $1.2\mathrm{e}{-2}$ [$5.6\mathrm{e}{-3}$, $2.8\mathrm{e}{-2}$] & $5.1\mathrm{e}{-3}$ [$2.3\mathrm{e}{-3}$, $1.2\mathrm{e}{-2}$] \\
+GoldsteinPriceLog & Exploit & inferred, std. & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] \\
+ & & inferred, raw & $3.6\mathrm{e}{-4}$ [$1.9\mathrm{e}{-4}$, $4.6\mathrm{e}{-4}$] & $2.1\mathrm{e}{-4}$ [$1.2\mathrm{e}{-4}$, $2.7\mathrm{e}{-4}$] & $9.4\mathrm{e}{-5}$ [$5.3\mathrm{e}{-5}$, $1.1\mathrm{e}{-4}$] \\
+Branin & EI & inferred, std. & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] & $1.0\mathrm{e}{-4}$ [$1.0\mathrm{e}{-4}$, $1.0\mathrm{e}{-4}$] \\
+ & & inferred, raw & $0.19$ [$0.13$, $0.26$] & $0.11$ [$8.5\mathrm{e}{-2}$, $0.15$] & $6.7\mathrm{e}{-2}$ [$6.0\mathrm{e}{-2}$, $7.1\mathrm{e}{-2}$] \\
+GoldsteinPriceLog & EI & inferred, std. & $1.7\mathrm{e}{-2}$ [$8.5\mathrm{e}{-3}$, $6.3\mathrm{e}{-2}$] & $1.3\mathrm{e}{-2}$ [$1.1\mathrm{e}{-2}$, $1.8\mathrm{e}{-2}$] & $6.6\mathrm{e}{-3}$ [$5.6\mathrm{e}{-3}$, $7.0\mathrm{e}{-3}$] \\
+ & & inferred, raw & $0.19$ [$9.0\mathrm{e}{-2}$, $0.68$] & $0.15$ [$0.12$, $0.21$] & $8.0\mathrm{e}{-2}$ [$7.0\mathrm{e}{-2}$, $8.7\mathrm{e}{-2}$] \\
+\midrule
+WangFreitas & Exploit & fixed, std. & $6.9\mathrm{e}{-6}$ [$2.5\mathrm{e}{-6}$, $1.2\mathrm{e}{-5}$] & $1.3\mathrm{e}{-5}$ [$4.6\mathrm{e}{-6}$, $2.4\mathrm{e}{-5}$] & $3.3\mathrm{e}{-5}$ [$1.1\mathrm{e}{-5}$, $6.0\mathrm{e}{-5}$] \\
+Branin & Exploit & fixed, std. & $3.1\mathrm{e}{-9}$ [$1.7\mathrm{e}{-9}$, $7.6\mathrm{e}{-9}$] & $5.8\mathrm{e}{-9}$ [$3.4\mathrm{e}{-9}$, $1.5\mathrm{e}{-8}$] & $1.2\mathrm{e}{-8}$ [$5.1\mathrm{e}{-9}$, $3.6\mathrm{e}{-8}$] \\
+GoldsteinPriceLog & Exploit & fixed, std. & $2.4\mathrm{e}{-7}$ [$1.8\mathrm{e}{-7}$, $3.6\mathrm{e}{-7}$] & $4.5\mathrm{e}{-7}$ [$3.0\mathrm{e}{-7}$, $6.8\mathrm{e}{-7}$] & $1.1\mathrm{e}{-6}$ [$7.2\mathrm{e}{-7}$, $1.7\mathrm{e}{-6}$] \\
+Hartmann6Log & Exploit & fixed, std. & $3.3\mathrm{e}{-7}$ [$2.8\mathrm{e}{-7}$, $3.6\mathrm{e}{-7}$] & $5.1\mathrm{e}{-7}$ [$4.7\mathrm{e}{-7}$, $6.1\mathrm{e}{-7}$] & $1.2\mathrm{e}{-6}$ [$1.0\mathrm{e}{-6}$, $1.4\mathrm{e}{-6}$] \\
+GSobolLog & Exploit & fixed, std. & $5.7\mathrm{e}{-8}$ [$4.3\mathrm{e}{-8}$, $7.1\mathrm{e}{-8}$] & $3.7\mathrm{e}{-8}$ [$3.5\mathrm{e}{-8}$, $4.5\mathrm{e}{-8}$] & $4.4\mathrm{e}{-8}$ [$4.2\mathrm{e}{-8}$, $4.5\mathrm{e}{-8}$] \\
+\midrule
+Branin & Exploit & lengthscale, inferred noise & $0.20$ [$0.13$, $0.24$] & $0.19$ [$0.12$, $0.22$] & $0.16$ [$0.12$, $0.20$] \\
+ & & lengthscale, fixed noise & $0.22$ [$0.15$, $0.26$] & $0.20$ [$0.13$, $0.23$] & $0.18$ [$0.12$, $0.21$] \\
+ & & lengthscale, their settings & $0.83$ [$0.63$, $0.97$] & $0.83$ [$0.64$, $0.97$] & $0.85$ [$0.65$, $1.03$] \\
+ & & signal var., their settings & $2.2\mathrm{e}{4}$ [$8.9\mathrm{e}{3}$, $5.7\mathrm{e}{4}$] & $2.5\mathrm{e}{4}$ [$8.9\mathrm{e}{3}$, $5.7\mathrm{e}{4}$] & $2.9\mathrm{e}{4}$ [$8.9\mathrm{e}{3}$, $5.9\mathrm{e}{4}$] \\
+GoldsteinPriceLog & Exploit & lengthscale, inferred noise & $5.4\mathrm{e}{-2}$ [$4.9\mathrm{e}{-2}$, $6.3\mathrm{e}{-2}$] & $5.0\mathrm{e}{-2}$ [$4.6\mathrm{e}{-2}$, $5.8\mathrm{e}{-2}$] & $4.4\mathrm{e}{-2}$ [$4.2\mathrm{e}{-2}$, $5.1\mathrm{e}{-2}$] \\
+ & & lengthscale, fixed noise & $4.8\mathrm{e}{-2}$ [$4.4\mathrm{e}{-2}$, $5.4\mathrm{e}{-2}$] & $4.5\mathrm{e}{-2}$ [$4.1\mathrm{e}{-2}$, $5.0\mathrm{e}{-2}$] & $4.1\mathrm{e}{-2}$ [$3.7\mathrm{e}{-2}$, $4.5\mathrm{e}{-2}$] \\
+ & & lengthscale, their settings & $0.17$ [$0.16$, $0.23$] & $0.17$ [$0.16$, $0.20$] & $0.18$ [$0.16$, $0.20$] \\
+ & & signal var., their settings & $76.73$ [$72.96$, $81.51$] & $75.63$ [$72.43$, $80.95$] & $75.77$ [$72.16$, $80.99$] \\
+Branin & EI & lengthscale, inferred noise & $0.29$ [$0.26$, $0.30$] & $0.25$ [$0.24$, $0.26$] & $0.23$ [$0.23$, $0.24$] \\
+ & & lengthscale, fixed noise & $0.35$ [$0.34$, $0.36$] & $0.35$ [$0.35$, $0.36$] & $0.35$ [$0.34$, $0.35$] \\
+ & & lengthscale, their settings & $1.17$ [$1.04$, $1.26$] & $1.81$ [$1.80$, $1.82$] & $2.05$ [$2.05$, $2.06$] \\
+ & & signal var., their settings & $1.7\mathrm{e}{5}$ [$1.0\mathrm{e}{5}$, $2.4\mathrm{e}{5}$] & $1.0\mathrm{e}{6}$ [$1.0\mathrm{e}{6}$, $1.0\mathrm{e}{6}$] & $1.0\mathrm{e}{6}$ [$1.0\mathrm{e}{6}$, $1.0\mathrm{e}{6}$] \\
+GoldsteinPriceLog & EI & lengthscale, inferred noise & $0.14$ [$0.12$, $0.24$] & $0.13$ [$0.12$, $0.14$] & $0.11$ [$0.11$, $0.11$] \\
+ & & lengthscale, fixed noise & $7.1\mathrm{e}{-2}$ [$6.3\mathrm{e}{-2}$, $7.9\mathrm{e}{-2}$] & $6.5\mathrm{e}{-2}$ [$6.1\mathrm{e}{-2}$, $7.4\mathrm{e}{-2}$] & $6.2\mathrm{e}{-2}$ [$5.9\mathrm{e}{-2}$, $6.5\mathrm{e}{-2}$] \\
+ & & lengthscale, their settings & $0.20$ [$0.19$, $0.21$] & $0.20$ [$0.19$, $0.21$] & $0.19$ [$0.18$, $0.19$] \\
+ & & signal var., their settings & $48.47$ [$47.88$, $49.62$] & $37.41$ [$36.72$, $38.21$] & $30.28$ [$30.02$, $30.71$] \\
+\bottomrule
+\end{tabular}
+\end{table}

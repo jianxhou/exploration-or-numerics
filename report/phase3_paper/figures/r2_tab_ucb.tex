@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\caption{UCB (schedule) against the other arms at $T=250$, over the ten problems of De~Ath et al.\ and their high- ($d\geq6$) and low-dimensional ($d\leq2$) subsets. The difference in mean log regret is UCB (schedule) minus the other arm, negative when the schedule arm is better, with a 95\% bootstrap interval that resamples seeds within problems; the line below gives the interval that resamples problems. The probability is that a run of UCB (schedule) ends with lower regret than a run of the other arm, with a seed-level interval. Post hoc.}
+\label{tab:r2-ucb}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllrrr}
+\toprule
+Optimiser & Other arm & & All 10 & High-$d$ & Low-$d$ \\
+\midrule
+NSGA-II & UCB ($\beta{=}2$) & difference & $+1.78$ [$+1.42$, $+2.14$] & $+1.86$ [$+1.63$, $+2.08$] & $+1.74$ [$+1.15$, $+2.32$] \\
+ & & \quad over problems & [$+0.74$, $+2.83$] & [$+0.89$, $+3.55$] & [$+0.18$, $+3.11$] \\
+ & & probability & $0.12$ [$0.09$, $0.15$] & $0.00$ [$0.00$, $0.00$] & $0.20$ [$0.16$, $0.26$] \\[1.5pt]
+ & EI & difference & $+1.25$ [$+0.98$, $+1.51$] & $+1.23$ [$+1.11$, $+1.35$] & $+1.26$ [$+0.80$, $+1.70$] \\
+ & & \quad over problems & [$+0.18$, $+2.46$] & [$+0.50$, $+2.61$] & [$-0.34$, $+3.06$] \\
+ & & probability & $0.19$ [$0.16$, $0.22$] & $0.00$ [$0.00$, $0.00$] & $0.31$ [$0.26$, $0.36$] \\[1.5pt]
+ & eps-PF (exact front) & difference & $+2.62$ [$+2.30$, $+2.92$] & $+1.66$ [$+1.53$, $+1.79$] & $+3.25$ [$+2.74$, $+3.76$] \\
+ & & \quad over problems & [$+1.17$, $+4.09$] & [$+0.83$, $+3.03$] & [$+0.96$, $+5.24$] \\
+ & & probability & $0.08$ [$0.05$, $0.10$] & $0.00$ [$0.00$, $0.00$] & $0.13$ [$0.09$, $0.17$] \\[1.5pt]
+ & eps-RS & difference & $+1.56$ [$+1.16$, $+1.97$] & $+1.71$ [$+1.54$, $+1.90$] & $+1.46$ [$+0.79$, $+2.13$] \\
+ & & \quad over problems & [$+0.60$, $+2.63$] & [$+0.90$, $+2.96$] & [$-0.01$, $+3.00$] \\
+ & & probability & $0.19$ [$0.16$, $0.22$] & $0.001$ [$0.000$, $0.003$] & $0.32$ [$0.26$, $0.37$] \\[1.5pt]
+gradient-based & UCB ($\beta{=}2$) & difference & $+1.72$ [$+1.41$, $+2.02$] & $+1.86$ [$+1.67$, $+2.06$] & $+1.62$ [$+1.12$, $+2.11$] \\
+ & & \quad over problems & [$+0.80$, $+2.61$] & [$+0.87$, $+3.56$] & [$+0.38$, $+2.63$] \\
+ & & probability & $0.12$ [$0.09$, $0.15$] & $0.00$ [$0.00$, $0.00$] & $0.20$ [$0.15$, $0.24$] \\[1.5pt]
+ & EI & difference & $+1.32$ [$+1.09$, $+1.54$] & $+1.22$ [$+1.14$, $+1.30$] & $+1.38$ [$+1.01$, $+1.75$] \\
+ & & \quad over problems & [$+0.03$, $+2.79$] & [$+0.46$, $+2.69$] & [$-0.60$, $+3.61$] \\
+ & & probability & $0.20$ [$0.18$, $0.23$] & $0.000$ [$0.000$, $0.002$] & $0.34$ [$0.29$, $0.39$] \\[1.5pt]
+ & eps-PF & difference & $+1.62$ [$+1.33$, $+1.91$] & $+1.63$ [$+1.48$, $+1.79$] & $+1.62$ [$+1.15$, $+2.08$] \\
+ & & \quad over problems & [$+0.90$, $+2.46$] & [$+0.68$, $+2.96$] & [$+0.63$, $+2.77$] \\
+ & & probability & $0.14$ [$0.11$, $0.17$] & $0.001$ [$0.000$, $0.004$] & $0.23$ [$0.18$, $0.28$] \\[1.5pt]
+ & eps-RS & difference & $+1.44$ [$+1.09$, $+1.79$] & $+1.65$ [$+1.51$, $+1.78$] & $+1.31$ [$+0.73$, $+1.88$] \\
+ & & \quad over problems & [$+0.52$, $+2.41$] & [$+0.69$, $+2.94$] & [$-0.01$, $+2.71$] \\
+ & & probability & $0.19$ [$0.16$, $0.22$] & $0.000$ [$0.000$, $0.002$] & $0.32$ [$0.27$, $0.37$] \\[1.5pt]
+\bottomrule
+\end{tabular}
+\end{table}

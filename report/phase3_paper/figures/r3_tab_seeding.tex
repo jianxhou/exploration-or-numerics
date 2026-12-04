@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Round 3: EI with BoTorch's default restart rule (\texttt{initialize\_q\_batch\_nonneg}) against EI as run in the earlier sections (\texttt{initialize\_q\_batch}), and LogEI as run against EI with the default rule, in mean log regret at $T=250$, gradient-based optimiser, default surrogate, paired by seed. Negative values favour the first-named arm. Group rows give the seed interval and the interval over problems. No cell failed, so every difference uses 30 pairs per problem. Post hoc.}
+\label{tab:r3-seeding}
+\scriptsize
+\begin{tabular}{lll}
+\toprule
+Problem or group & EI (default rule) minus EI (as run) & LogEI minus EI (default rule) \\
+\midrule
+WangFreitas & $-1.12$ [$-2.17$, $-0.31$] & $+2.17$ [$+0.80$, $+3.73$] \\
+BraninForrester & $-1.08$ [$-1.89$, $-0.29$] & $+2.05$ [$+0.73$, $+3.34$] \\
+Branin & $+0.45$ [$-0.18$, $+1.06$] & $+0.50$ [$-0.28$, $+1.30$] \\
+Cosines & $-0.16$ [$-0.84$, $+0.50$] & $+0.71$ [$-0.07$, $+1.46$] \\
+GoldsteinPriceLog & $-1.09$ [$-1.81$, $-0.45$] & $-1.04$ [$-1.94$, $-0.05$] \\
+SixHumpCamelLog & $-0.10$ [$-0.34$, $+0.09$] & $+0.17$ [$-0.03$, $+0.43$] \\
+Hartmann6Log & $+0.03$ [$-0.29$, $+0.34$] & $-0.27$ [$-0.65$, $+0.11$] \\
+GSobolLog & $-0.06$ [$-0.16$, $+0.03$] & $-0.001$ [$-0.09$, $+0.09$] \\
+RosenbrockLog & $-0.04$ [$-0.11$, $+0.02$] & $-0.07$ [$-0.13$, $-0.01$] \\
+StyblinskiTangLog & $+0.04$ [$-0.01$, $+0.09$] & $-0.18$ [$-0.31$, $-0.09$] \\
+\midrule
+All 10 & $-0.31$ [$-0.50$, $-0.15$] [$-0.67$, $-0.00$] & $+0.40$ [$+0.16$, $+0.66$] [$-0.15$, $+1.03$] \\
+$d\leq2$ & $-0.51$ [$-0.81$, $-0.25$] [$-0.94$, $-0.01$] & $+0.76$ [$+0.35$, $+1.19$] [$-0.09$, $+1.61$] \\
+$d\geq6$ & $-0.01$ [$-0.10$, $+0.07$] [$-0.05$, $+0.03$] & $-0.13$ [$-0.23$, $-0.03$] [$-0.23$, $-0.04$] \\
+\bottomrule
+\end{tabular}
+\end{table}

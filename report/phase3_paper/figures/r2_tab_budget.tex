@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Advantage of the eps-greedy arms over EI by evaluation budget $T$: difference in mean log regret over the ten problems of De~Ath et al.\ (EI minus the arm, positive when the arm is better). First line: 95\% bootstrap interval that resamples seeds within problems. Second line: the interval that resamples problems, as in Section~\ref{sec:h3}. The pre-registered eps-PF shares EI's acquisition search; the exact-front arm does not. Post hoc.}
+\label{tab:r2-budget}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llrrrr}
+\toprule
+Optimiser & Arm & $T=50$ & $T=100$ & $T=150$ & $T=250$ \\
+\midrule
+NSGA-II & eps-PF (exact front) & $+0.27$ [$+0.03$, $+0.51$] & $+0.80$ [$+0.52$, $+1.09$] & $+1.08$ [$+0.82$, $+1.35$] & $+1.37$ [$+1.09$, $+1.65$] \\
+ & \quad over problems & [$-0.32$, $+1.00$] & [$+0.02$, $+1.70$] & [$+0.35$, $+1.92$] & [$+0.57$, $+2.41$] \\[1.5pt]
+ & eps-RS & $-0.20$ [$-0.51$, $+0.12$] & $-0.07$ [$-0.39$, $+0.26$] & $+0.002$ [$-0.30$, $+0.33$] & $+0.31$ [$-0.04$, $+0.68$] \\
+ & \quad over problems & [$-1.10$, $+0.67$] & [$-0.99$, $+0.94$] & [$-0.96$, $+1.04$] & [$-0.85$, $+1.78$] \\[1.5pt]
+ & eps-PF (pre-registered) & $-0.24$ [$-0.50$, $+0.03$] & $+0.25$ [$-0.02$, $+0.52$] & $+0.50$ [$+0.23$, $+0.77$] & $+0.80$ [$+0.51$, $+1.10$] \\
+ & \quad over problems & [$-0.80$, $+0.32$] & [$-0.28$, $+0.89$] & [$+0.04$, $+1.02$] & [$+0.15$, $+1.54$] \\[1.5pt]
+gradient-based & eps-PF & $-0.32$ [$-0.55$, $-0.08$] & $-0.19$ [$-0.42$, $+0.03$] & $-0.16$ [$-0.37$, $+0.06$] & $+0.30$ [$+0.08$, $+0.52$] \\
+ & \quad over problems & [$-0.96$, $+0.23$] & [$-1.01$, $+0.48$] & [$-0.99$, $+0.58$] & [$-0.49$, $+1.08$] \\[1.5pt]
+ & eps-RS & $-0.46$ [$-0.70$, $-0.22$] & $-0.28$ [$-0.56$, $-0.01$] & $-0.14$ [$-0.45$, $+0.19$] & $+0.13$ [$-0.22$, $+0.46$] \\
+ & \quad over problems & [$-1.41$, $+0.29$] & [$-1.43$, $+0.67$] & [$-1.44$, $+0.98$] & [$-1.36$, $+1.52$] \\[1.5pt]
+\bottomrule
+\end{tabular}
+\end{table}

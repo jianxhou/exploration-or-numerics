@@ -1,0 +1,32 @@
+\begin{table}[t]
+\centering
+\caption{EI with BoTorch's default restart rule (\texttt{initialize\_q\_batch\_nonneg}) against EI as run in the earlier sections (\texttt{initialize\_q\_batch}), and LogEI as run against EI with the default rule, in mean log regret at $T=250$, gradient-based optimiser, paired by seed. Inferred noise: round 3, default surrogate. Fixed noise: round 4. Problem rows give the 95\% interval over seeds. Group rows give the interval over seeds and, on the line below, the interval over problems. Negative values favour the first-named arm. A seed whose cell failed in either arm is dropped from the pair. Pairs where fewer than 30, by columns 1 and 2: 30 throughout; column 3: BraninForrester 26, Branin 27 and Cosines 25; column 4: BraninForrester 28, Branin 26 and Cosines 24. Post hoc.}
+\label{tab:r3-seeding}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lllll}
+\toprule
+ & \multicolumn{2}{c}{Inferred noise} & \multicolumn{2}{c}{Fixed noise} \\
+ & EI (default rule) & LogEI minus & EI (default rule) & LogEI minus \\
+Problem or group & minus EI (as run) & EI (default rule) & minus EI (as run) & EI (default rule) \\
+\midrule
+WangFreitas & $-1.12$ [$-2.17$, $-0.31$] & $+2.17$ [$+0.80$, $+3.73$] & $-1.27$ [$-3.71$, $+1.24$] & $+4.93$ [$+2.50$, $+7.30$] \\
+BraninForrester & $-1.08$ [$-1.89$, $-0.29$] & $+2.05$ [$+0.73$, $+3.34$] & $-2.68$ [$-4.63$, $-0.86$] & $-2.21$ [$-3.40$, $-1.06$] \\
+Branin & $+0.45$ [$-0.18$, $+1.06$] & $+0.50$ [$-0.28$, $+1.30$] & $-2.71$ [$-4.22$, $-1.21$] & $-0.46$ [$-1.21$, $+0.18$] \\
+Cosines & $-0.16$ [$-0.84$, $+0.50$] & $+0.71$ [$-0.07$, $+1.46$] & $-0.58$ [$-1.74$, $+0.63$] & $-0.78$ [$-2.00$, $+0.40$] \\
+GoldsteinPriceLog & $-1.09$ [$-1.81$, $-0.45$] & $-1.04$ [$-1.94$, $-0.05$] & $-0.26$ [$-0.99$, $+0.44$] & $-1.26$ [$-2.15$, $-0.36$] \\
+SixHumpCamelLog & $-0.10$ [$-0.34$, $+0.09$] & $+0.17$ [$-0.03$, $+0.43$] & $-0.18$ [$-0.54$, $+0.12$] & $+0.13$ [$-0.23$, $+0.52$] \\
+Hartmann6Log & $+0.03$ [$-0.29$, $+0.34$] & $-0.27$ [$-0.65$, $+0.11$] & $-0.25$ [$-0.66$, $+0.13$] & $-2.18$ [$-2.61$, $-1.74$] \\
+GSobolLog & $-0.06$ [$-0.16$, $+0.03$] & $-0.001$ [$-0.09$, $+0.09$] & $-0.04$ [$-0.13$, $+0.06$] & $-0.04$ [$-0.10$, $+0.03$] \\
+RosenbrockLog & $-0.04$ [$-0.11$, $+0.02$] & $-0.07$ [$-0.13$, $-0.01$] & $-0.03$ [$-0.08$, $+0.02$] & $-0.08$ [$-0.14$, $-0.03$] \\
+StyblinskiTangLog & $+0.04$ [$-0.01$, $+0.09$] & $-0.18$ [$-0.31$, $-0.09$] & $+0.06$ [$+0.02$, $+0.10$] & $-0.30$ [$-0.44$, $-0.19$] \\
+\midrule
+All 10 & $-0.31$ [$-0.50$, $-0.15$] & $+0.40$ [$+0.16$, $+0.66$] & $-0.79$ [$-1.17$, $-0.42$] & $-0.22$ [$-0.54$, $+0.11$] \\
+ & \phantom{$+0.00$} [$-0.67$, $-0.00$] & \phantom{$+0.00$} [$-0.15$, $+1.03$] & \phantom{$+0.00$} [$-1.49$, $-0.21$] & \phantom{$+0.00$} [$-1.22$, $+1.09$] \\
+$d\leq2$ & $-0.51$ [$-0.81$, $-0.25$] & $+0.76$ [$+0.35$, $+1.19$] & $-1.28$ [$-1.90$, $-0.65$] & $+0.06$ [$-0.47$, $+0.59$] \\
+ & \phantom{$+0.00$} [$-0.94$, $-0.01$] & \phantom{$+0.00$} [$-0.09$, $+1.61$] & \phantom{$+0.00$} [$-2.11$, $-0.46$] & \phantom{$+0.00$} [$-1.39$, $+2.13$] \\
+$d\geq6$ & $-0.01$ [$-0.10$, $+0.07$] & $-0.13$ [$-0.23$, $-0.03$] & $-0.07$ [$-0.17$, $+0.04$] & $-0.65$ [$-0.77$, $-0.53$] \\
+ & \phantom{$+0.00$} [$-0.05$, $+0.03$] & \phantom{$+0.00$} [$-0.23$, $-0.04$] & \phantom{$+0.00$} [$-0.20$, $+0.04$] & \phantom{$+0.00$} [$-1.65$, $-0.06$] \\
+\bottomrule
+\end{tabular}
+\end{table}

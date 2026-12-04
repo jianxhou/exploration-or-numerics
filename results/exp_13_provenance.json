@@ -1,0 +1,92 @@
+{
+ "freeze": {
+  "commit": "fccc28a",
+  "date": "2026-06-23"
+ },
+ "events": [
+  {
+   "event": "Round-2 protocol, part 1 (arms, cells, gates)",
+   "commit": "cd3b9f7",
+   "date": "2026-11-28",
+   "state": "no round-2 cell; results of the earlier sections visible",
+   "day": 158
+  },
+  {
+   "event": "Round-2 arms, runner and tests",
+   "commit": "4e368a5",
+   "date": "2026-11-28",
+   "state": "pilot cells only (seeds 900 and above, never analysed)",
+   "day": 158
+  },
+  {
+   "event": "Round-2 protocol, analysis part: analyses, status rules, framings",
+   "commit": "249b2ce",
+   "date": "2026-11-28",
+   "state": "no round-2 analysis computed",
+   "day": 158
+  },
+  {
+   "event": "Round-2 analysis script and first output",
+   "commit": "ba7e35b",
+   "date": "2026-11-28",
+   "state": "analyses first computed, on the arms of the earlier sections",
+   "day": 158
+  },
+  {
+   "event": "Protocol amendment R2-A2 (statuses per comparator, added measures)",
+   "commit": "d19f8e8",
+   "date": "2026-11-28",
+   "state": "interim results read; no threshold changed",
+   "day": 158
+  },
+  {
+   "event": "Cells of UCB (schedule), NSGA-II complete, gates passed",
+   "commit": "60211ef",
+   "date": "2026-11-28",
+   "state": "arm enters the analysis",
+   "day": 158
+  },
+  {
+   "event": "Protocol amendment R2-A3 (the measures and rules on their published runs)",
+   "commit": "b08adf1",
+   "date": "2026-11-28",
+   "state": "a recomputation of part of the baseline seen; no rule changed",
+   "day": 158
+  },
+  {
+   "event": "Protocol amendment R2-A4 (change between budgets, probability by dimension group, two sensitivities of the baseline)",
+   "commit": "9dfe2a7",
+   "date": "2026-11-28",
+   "state": "baseline computed and read; the added quantities already computed by readers",
+   "day": 158
+  },
+  {
+   "event": "Protocol amendment R2-A5 (two sensitivities of the additions of R2-A4)",
+   "commit": "7783eaf",
+   "date": "2026-11-28",
+   "state": "additions of R2-A4 computed and read; both sensitivities already computed by readers",
+   "day": 158
+  },
+  {
+   "event": "Cells of eps-RS, NSGA-II complete, gates passed",
+   "commit": "9a85269",
+   "date": "2026-11-28",
+   "state": "arm enters the analysis",
+   "day": 158
+  },
+  {
+   "event": "Cells of UCB (schedule), gradient-based complete, gates passed",
+   "commit": "00f2725",
+   "date": "2026-11-28",
+   "state": "arm enters the analysis",
+   "day": 158
+  },
+  {
+   "event": "Protocol amendment R2-A6 (C1 counts with two comparisons per arm; two readings of rules recorded)",
+   "commit": "2bc051c",
+   "date": "2026-11-28",
+   "state": "all arms integrated and read; the counts already computed by readers",
+   "day": 158
+  }
+ ]
+}

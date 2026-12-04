@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\caption{Per-problem numbers behind row C1 of Table~\ref{tab:r2-claims}, NSGA-II, $T=250$: median regret of EI and of each eps-greedy arm, a $p$-value, and whether the arm counts as at least as effective as EI. The $p$-value comes from the one-sided paired Wilcoxon test whose alternative is that EI is better. For the status-setting arms it is Holm-adjusted over their comparisons on that problem (four comparisons); the pre-registered arm is tested on its own. Post hoc.}
+\label{tab:r2-c1}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrcrrcrrc}
+\toprule
+ & & \multicolumn{3}{c}{eps-PF (exact front)} & \multicolumn{3}{c}{eps-RS} & \multicolumn{3}{c}{eps-PF (pre-registered)} \\
+Problem & EI & median & $p$ & at least & median & $p$ & at least & median & $p$ & at least \\
+\midrule
+WangFreitas & $2.00$ & $2.00$ & 1.000 & yes & $4.5\mathrm{e}{-3}$ & 1.000 & yes & $2.00$ & 0.921 & yes \\
+BraninForrester & $1.8\mathrm{e}{-4}$ & $2.8\mathrm{e}{-5}$ & 1.000 & yes & $3.8\mathrm{e}{-3}$ & $<0.001$ & no & $4.3\mathrm{e}{-4}$ & 0.226 & yes \\
+Branin & $7.3\mathrm{e}{-5}$ & $2.4\mathrm{e}{-5}$ & 1.000 & yes & $4.0\mathrm{e}{-4}$ & 0.052 & yes & $1.1\mathrm{e}{-4}$ & 0.420 & yes \\
+Cosines & $3.0\mathrm{e}{-2}$ & $2.9\mathrm{e}{-3}$ & 0.903 & yes & $1.7\mathrm{e}{-2}$ & 0.834 & yes & $1.1\mathrm{e}{-2}$ & 0.335 & yes \\
+GoldsteinPriceLog & $5.6\mathrm{e}{-3}$ & $9.0\mathrm{e}{-6}$ & 1.000 & yes & $3.6\mathrm{e}{-3}$ & 0.411 & yes & $1.1\mathrm{e}{-4}$ & 1.000 & yes \\
+SixHumpCamelLog & $4.67$ & $0.71$ & 1.000 & yes & $1.51$ & 1.000 & yes & $0.98$ & 1.000 & yes \\
+Hartmann6Log & $4.0\mathrm{e}{-3}$ & $2.4\mathrm{e}{-3}$ & 1.000 & yes & $3.1\mathrm{e}{-3}$ & 1.000 & yes & $6.8\mathrm{e}{-3}$ & 0.046 & no \\
+GSobolLog & $8.90$ & $4.17$ & 1.000 & yes & $3.37$ & 1.000 & yes & $3.02$ & 1.000 & yes \\
+RosenbrockLog & $7.53$ & $4.75$ & 1.000 & yes & $3.49$ & 1.000 & yes & $3.47$ & 1.000 & yes \\
+StyblinskiTangLog & $1.72$ & $1.64$ & 1.000 & yes & $2.05$ & 0.059 & yes & $2.06$ & $<0.001$ & no \\
+\bottomrule
+\end{tabular}
+\end{table}

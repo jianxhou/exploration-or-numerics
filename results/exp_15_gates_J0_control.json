@@ -1,0 +1,68 @@
+{
+ "gate": "J0 control",
+ "rule": "re-run median final regret inside the 95% seed-bootstrap interval of the June median, for each of the four problem-arm pairs",
+ "bootstrap": {
+  "B": 10000,
+  "seed": 20261129,
+  "resampled": "seeds"
+ },
+ "pairs": [
+  {
+   "problem": "Branin",
+   "arm": "Exploit",
+   "n_rerun_complete": 30,
+   "n_missing_or_failed": 0,
+   "june_median_final_regret": 0.004922660419135805,
+   "june_bootstrap_95": [
+    0.0025833022931597283,
+    0.011359523506422664
+   ],
+   "rerun_median_final_regret": 0.004921112443087128,
+   "n_trajectories_bit_identical_to_june": 0,
+   "passed": true
+  },
+  {
+   "problem": "Branin",
+   "arm": "EI",
+   "n_rerun_complete": 30,
+   "n_missing_or_failed": 0,
+   "june_median_final_regret": 2.30234474382085e-05,
+   "june_bootstrap_95": [
+    6.926227478554203e-06,
+    5.174727847900851e-05
+   ],
+   "rerun_median_final_regret": 2.2992940053145894e-05,
+   "n_trajectories_bit_identical_to_june": 0,
+   "passed": true
+  },
+  {
+   "problem": "GoldsteinPriceLog",
+   "arm": "Exploit",
+   "n_rerun_complete": 30,
+   "n_missing_or_failed": 0,
+   "june_median_final_regret": 2.304234704774076,
+   "june_bootstrap_95": [
+    0.0007351571200053808,
+    3.3181685891928367
+   ],
+   "rerun_median_final_regret": 2.3042347048237177,
+   "n_trajectories_bit_identical_to_june": 0,
+   "passed": true
+  },
+  {
+   "problem": "GoldsteinPriceLog",
+   "arm": "EI",
+   "n_rerun_complete": 30,
+   "n_missing_or_failed": 0,
+   "june_median_final_regret": 0.030558062490570692,
+   "june_bootstrap_95": [
+    0.018325472844712754,
+    0.055409369100273054
+   ],
+   "rerun_median_final_regret": 0.030558062490570692,
+   "n_trajectories_bit_identical_to_june": 10,
+   "passed": true
+  }
+ ],
+ "passed": true
+}

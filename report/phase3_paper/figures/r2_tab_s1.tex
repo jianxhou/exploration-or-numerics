@@ -1,0 +1,36 @@
+\begin{table}[t]
+\centering
+\caption{Per-problem numbers behind row S1 of Table~\ref{tab:r2-claims}: median regret of EI and of each eps-greedy arm of the rules under NSGA-II at $T=50$ and $T=250$. The last two columns say whether EI has the higher median at $T=50$ and whether the ratio of EI's median to the arm's shrinks by $T=250$. On WangFreitas the medians of EI and of the exact-front eps-PF arm agree to the printed precision, and most of their runs stall. Post hoc.}
+\label{tab:r2-s1}
+\footnotesize
+\begin{tabular}{lrrrrcc}
+\toprule
+ & \multicolumn{2}{c}{$T=50$} & \multicolumn{2}{c}{$T=250$} & EI behind & Ratio \\
+Problem & EI & arm & EI & arm & at $T=50$ & shrinks \\
+\midrule
+\multicolumn{7}{l}{\emph{eps-PF (exact front)}} \\
+WangFreitas & $2.00$ & $2.00$ & $2.00$ & $2.00$ & yes & yes \\
+BraninForrester & $6.1\mathrm{e}{-3}$ & $9.3\mathrm{e}{-3}$ & $1.8\mathrm{e}{-4}$ & $2.8\mathrm{e}{-5}$ & no & no \\
+Branin & $1.8\mathrm{e}{-3}$ & $1.3\mathrm{e}{-3}$ & $7.3\mathrm{e}{-5}$ & $2.4\mathrm{e}{-5}$ & yes & no \\
+Cosines & $8.6\mathrm{e}{-2}$ & $0.42$ & $3.0\mathrm{e}{-2}$ & $2.9\mathrm{e}{-3}$ & no & no \\
+GoldsteinPriceLog & $0.27$ & $3.5\mathrm{e}{-3}$ & $5.6\mathrm{e}{-3}$ & $9.0\mathrm{e}{-6}$ & yes & no \\
+SixHumpCamelLog & $5.52$ & $2.07$ & $4.67$ & $0.71$ & yes & no \\
+Hartmann6Log & $3.0\mathrm{e}{-2}$ & $1.5\mathrm{e}{-2}$ & $4.0\mathrm{e}{-3}$ & $2.4\mathrm{e}{-3}$ & yes & yes \\
+GSobolLog & $11.30$ & $10.42$ & $8.90$ & $4.17$ & yes & no \\
+RosenbrockLog & $8.88$ & $9.43$ & $7.53$ & $4.75$ & no & no \\
+StyblinskiTangLog & $2.71$ & $2.73$ & $1.72$ & $1.64$ & no & no \\
+\midrule
+\multicolumn{7}{l}{\emph{eps-RS}} \\
+WangFreitas & $2.00$ & $2.00$ & $2.00$ & $4.5\mathrm{e}{-3}$ & no & no \\
+BraninForrester & $6.1\mathrm{e}{-3}$ & $0.26$ & $1.8\mathrm{e}{-4}$ & $3.8\mathrm{e}{-3}$ & no & no \\
+Branin & $1.8\mathrm{e}{-3}$ & $6.1\mathrm{e}{-3}$ & $7.3\mathrm{e}{-5}$ & $4.0\mathrm{e}{-4}$ & no & yes \\
+Cosines & $8.6\mathrm{e}{-2}$ & $0.27$ & $3.0\mathrm{e}{-2}$ & $1.7\mathrm{e}{-2}$ & no & no \\
+GoldsteinPriceLog & $0.27$ & $2.31$ & $5.6\mathrm{e}{-3}$ & $3.6\mathrm{e}{-3}$ & no & no \\
+SixHumpCamelLog & $5.52$ & $1.74$ & $4.67$ & $1.51$ & yes & yes \\
+Hartmann6Log & $3.0\mathrm{e}{-2}$ & $2.5\mathrm{e}{-2}$ & $4.0\mathrm{e}{-3}$ & $3.1\mathrm{e}{-3}$ & yes & no \\
+GSobolLog & $11.30$ & $10.30$ & $8.90$ & $3.37$ & yes & no \\
+RosenbrockLog & $8.88$ & $9.09$ & $7.53$ & $3.49$ & no & no \\
+StyblinskiTangLog & $2.71$ & $2.69$ & $1.72$ & $2.05$ & yes & yes \\
+\bottomrule
+\end{tabular}
+\end{table}

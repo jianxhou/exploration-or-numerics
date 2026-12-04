@@ -1,0 +1,62 @@
+{
+ "job": "J3",
+ "surrogate": "S0",
+ "arms": [
+  "EIdefault"
+ ],
+ "a_file_count": {
+  "n_files": 300,
+  "expected": 300,
+  "n_missing": 0,
+  "n_unexpected": 0,
+  "n_complete": 300,
+  "n_failed": 0,
+  "n_complete_wrong_length": 0,
+  "n_failed_not_under_rule": 0,
+  "passed": true
+ },
+ "b_finite": {
+  "n_nonfinite": 0,
+  "bad_runs": [],
+  "passed": true
+ },
+ "c_paired_designs_all_cells": {
+  "n_cells_checked": 300,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "passed": true
+ },
+ "d_versions_and_records": {
+  "recorded_versions": {
+   "python": "3.11.15",
+   "torch": "2.12.0",
+   "botorch": "0.17.2",
+   "gpytorch": "1.15.2",
+   "numpy": "2.4.6"
+  },
+  "n_version_mismatch": 0,
+  "n_metadata_mismatch": 0,
+  "n_probe_mismatch": 0,
+  "n_missing_hyperparameter_snapshots": 0,
+  "n_wrong_likelihood_class": 0,
+  "expected_likelihood": "GaussianLikelihood",
+  "n_snapshot_fit_errors_at_250": 0,
+  "noise_floor": null,
+  "passed": true
+ },
+ "e_negative_clips": {
+  "n_negative_clips": 0,
+  "note": "reported; not a pass criterion"
+ },
+ "f_failures_and_jitter": {
+  "n_failed_cells": 0,
+  "failed_by_problem_arm": {},
+  "n_cells_with_one_retry": 0,
+  "n_cells_with_jitter": 0,
+  "largest_jitter": 0.0,
+  "n_cells_with_jitter_in_proposal": 0,
+  "largest_jitter_in_proposal": 0.0,
+  "note": "reported; failed cells are stored under the failure rule and counted"
+ },
+ "passed": true
+}

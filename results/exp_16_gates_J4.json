@@ -1,0 +1,82 @@
+{
+ "job": "J4",
+ "surrogate": "S1",
+ "arms": [
+  "EIdefault"
+ ],
+ "protocol": "docs/posthoc_protocol_r4.md@exp16-protocol",
+ "a_file_count": {
+  "n_files": 300,
+  "expected": 300,
+  "n_missing": 0,
+  "n_unexpected": 0,
+  "n_complete": 290,
+  "n_failed": 10,
+  "n_complete_wrong_length": 0,
+  "n_failed_not_under_rule": 0,
+  "passed": true
+ },
+ "b_finite": {
+  "n_nonfinite": 0,
+  "bad_runs": [],
+  "passed": true
+ },
+ "c_paired_designs_all_cells": {
+  "n_cells_checked": 300,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "passed": true
+ },
+ "d_versions_and_records": {
+  "recorded_versions": {
+   "python": "3.11.15",
+   "torch": "2.12.0",
+   "botorch": "0.17.2",
+   "gpytorch": "1.15.2",
+   "numpy": "2.4.6"
+  },
+  "n_version_mismatch": 0,
+  "n_metadata_mismatch": 0,
+  "n_with_probe_record": 0,
+  "n_missing_hyperparameter_snapshots": 0,
+  "n_wrong_likelihood_class": 0,
+  "expected_likelihood": "FixedNoiseGaussianLikelihood",
+  "n_raw_noise_not_1e-6_or_floor_not_lowered": 0,
+  "n_snapshot_fit_errors_at_250": 1,
+  "noise_floor": "lowered",
+  "fallback_recording": "kept",
+  "strategy_class": "EIDefaultSeedingRecorded",
+  "n_fallback_record_mismatch": 0,
+  "passed": true
+ },
+ "s_seeding_string": {
+  "seeding_string": "optimize_acqf default: initialize_q_batch_nonneg, redraw active",
+  "j3_seeding_strings": {
+   "optimize_acqf default: initialize_q_batch_nonneg, redraw active": 300
+  },
+  "n_j3_cells": 300,
+  "n_cells_with_other_string": 0,
+  "passed": true
+ },
+ "e_negative_clips": {
+  "n_negative_clips": 0,
+  "note": "reported; not a pass criterion"
+ },
+ "f_failures_and_jitter": {
+  "n_failed_cells": 10,
+  "failed_by_problem": {
+   "BraninForrester": 2,
+   "Branin": 3,
+   "Cosines": 5
+  },
+  "n_cells_with_one_retry": 56,
+  "n_cells_with_jitter": 0,
+  "largest_jitter": 0.0,
+  "n_cells_with_jitter_in_proposal": 0,
+  "largest_jitter_in_proposal": 0.0,
+  "n_cells_with_a_recorded_fallback": 76,
+  "note": "reported; failed cells are stored under the failure rule and counted"
+ },
+ "time": "2026-11-29 19:48:09",
+ "passed": true
+}

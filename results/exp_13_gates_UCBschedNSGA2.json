@@ -1,0 +1,42 @@
+{
+ "arms": [
+  "UCBschedNSGA2"
+ ],
+ "a_file_count": {
+  "n_files": 330,
+  "expected": 330,
+  "n_missing": 0,
+  "n_wrong_length": 0,
+  "passed": true
+ },
+ "b_finite_finals": {
+  "n_nonfinite_final": 0,
+  "bad_runs": [],
+  "passed": true
+ },
+ "c_paired_designs_all_cells": {
+  "n_cells_checked": 330,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "passed": true
+ },
+ "d_versions": {
+  "recorded_versions": {
+   "python": "3.11.15",
+   "torch": "2.12.0",
+   "botorch": "0.17.2",
+   "gpytorch": "1.15.2",
+   "numpy": "2.4.6",
+   "pymoo": "0.6.1.6"
+  },
+  "n_version_mismatch": 0,
+  "n_protocol_or_probe_mismatch": 0,
+  "passed": true
+ },
+ "e_negative_clips": {
+  "n_negative_clips": 0,
+  "note": "reported; not a pass criterion"
+ },
+ "all_passed": true,
+ "passed": true
+}
