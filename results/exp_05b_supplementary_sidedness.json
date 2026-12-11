@@ -1,0 +1,452 @@
+{
+  "provenance": {
+    "source": "https://github.com/georgedeath/egreedy",
+    "commit": "4ab1a991e46162eafb3e51575a47fbcda578a5f5",
+    "data_dir": "~/projects/egreedy",
+    "paper": "De Ath et al., Greed is Good (ACM TELO 2021), supplementary table of the untransformed functions",
+    "file_pattern": "{Problem}_{run}_250_{Method}.npz, runs 1..51, eps arms eRandom_eps0.1 / eFront_eps0.1",
+    "analysis": "Analysis B of experiments/exp_05_tier1a_reanalysis.py (load_fopt, load_best_so_far, regret_at, equivalence_sets), imported and called unchanged; only its module-level table of problems (PROBLEMS) is replaced",
+    "exp_05_sha256": "677c8475e952824a104c82b54ed8438ea383a2844584ef5d43dadafebb7a4306",
+    "settings": {
+      "runs": 51,
+      "T": 250,
+      "alpha": 0.05,
+      "test": "paired Wilcoxon signed-rank against the best-median method",
+      "alternatives": {
+        "one_sided": "greater",
+        "two_sided": "two-sided"
+      },
+      "correction": "holm",
+      "methods": [
+        "LHS",
+        "Explore",
+        "EI",
+        "PI",
+        "UCB",
+        "PFRandom",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "versions": {
+      "python": "3.11.15",
+      "numpy": "2.4.6",
+      "scipy": "1.17.1",
+      "statsmodels": "0.14.6"
+    }
+  },
+  "check_table_2": {
+    "stored_output": "results/exp_05_tier1a.json",
+    "problems": [
+      "WangFreitas",
+      "BraninForrester",
+      "Branin",
+      "Cosines",
+      "logGoldsteinPrice",
+      "logSixHumpCamel",
+      "logHartmann6",
+      "logGSobol",
+      "logRosenbrock",
+      "logStyblinskiTang"
+    ],
+    "fields_compared": [
+      "best_method",
+      "equivalent_to_best",
+      "holm_pvalues"
+    ],
+    "differing": [],
+    "equal_to_stored_output": true
+  },
+  "problems": {
+    "GoldsteinPrice": 2,
+    "SixHumpCamel": 2,
+    "Hartmann6": 6,
+    "GSobol": 10,
+    "Rosenbrock": 10,
+    "StyblinskiTang": 10
+  },
+  "f_opt_sources": {
+    "GoldsteinPrice": {
+      "class": "GoldsteinPrice",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 258,
+      "value": 3.0
+    },
+    "SixHumpCamel": {
+      "class": "SixHumpCamel",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 375,
+      "value": -1.0316284229280819
+    },
+    "Hartmann6": {
+      "class": "Hartmann6",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 477,
+      "value": -3.322368011391339
+    },
+    "GSobol": {
+      "class": "GSobol",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 561,
+      "value": 0.0009765625
+    },
+    "Rosenbrock": {
+      "class": "Rosenbrock",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 616,
+      "value": 0.0
+    },
+    "StyblinskiTang": {
+      "class": "StyblinskiTang",
+      "file": "egreedy/test_problems/synthetic_problems.py",
+      "yopt_assignment_line": 670,
+      "value": -391.661657037714
+    }
+  },
+  "median_regret": {
+    "GoldsteinPrice": {
+      "LHS": 5.8458262546099995,
+      "Explore": 4.133094700026945,
+      "EI": 0.0001819246968928212,
+      "PI": 0.00033004286040094755,
+      "UCB": 0.058047426537616076,
+      "PFRandom": 0.578806704068993,
+      "eRandom": 4.0375549829274604e-05,
+      "eFront": 6.010704647207987e-05,
+      "Exploit": 7.264154439878823e-05
+    },
+    "SixHumpCamel": {
+      "LHS": 0.04849044847729145,
+      "Explore": 0.05747879458981098,
+      "EI": 9.572541093127995e-07,
+      "PI": 2.015510441211177e-06,
+      "UCB": 1.9233118246919645e-06,
+      "PFRandom": 0.00026283753241806984,
+      "eRandom": 9.91202132150093e-07,
+      "eFront": 1.0256284277421202e-06,
+      "Exploit": 1.292946741893175e-06
+    },
+    "Hartmann6": {
+      "LHS": 0.9498713672074071,
+      "Explore": 0.8511926857013643,
+      "EI": 0.0012988702252427764,
+      "PI": 0.0010587788156750655,
+      "UCB": 0.42485783728653326,
+      "PFRandom": 0.02925458451279095,
+      "eRandom": 0.0008540479917393817,
+      "eFront": 0.0011664730905902587,
+      "Exploit": 0.0009784791458482545
+    },
+    "GSobol": {
+      "LHS": 3428.3821103757923,
+      "Explore": 38096.72745363766,
+      "EI": 467.9529517778815,
+      "PI": 344.67965331298655,
+      "UCB": 457.1779357462133,
+      "PFRandom": 918.1282442831016,
+      "eRandom": 163.22888724441148,
+      "eFront": 407.5622402292862,
+      "Exploit": 521.2013981114843
+    },
+    "Rosenbrock": {
+      "LHS": 53489.518116485146,
+      "Explore": 175809.3435742169,
+      "EI": 1345.9020573407042,
+      "PI": 2259.7697694069047,
+      "UCB": 1486.8454932154875,
+      "PFRandom": 4450.858720751257,
+      "eRandom": 1108.073831864223,
+      "eFront": 1346.6099073941868,
+      "Exploit": 1376.5981843890147
+    },
+    "StyblinskiTang": {
+      "LHS": 135.15814913943814,
+      "Explore": 193.76445567685693,
+      "EI": 44.83637408841224,
+      "PI": 42.44386640425512,
+      "UCB": 158.4896234039583,
+      "PFRandom": 121.46760987014551,
+      "eRandom": 44.35141446934574,
+      "eFront": 44.167029043373816,
+      "Exploit": 44.840388388726524
+    }
+  },
+  "equivalence_sets_one_sided": {
+    "GoldsteinPrice": {
+      "best_method": "eRandom",
+      "best_median": 4.0375549829274604e-05,
+      "holm_pvalues": {
+        "LHS": 0.001276,
+        "Explore": 0.001384,
+        "EI": 0.01753,
+        "PI": 0.01753,
+        "UCB": 0.001466,
+        "PFRandom": 0.001466,
+        "eFront": 0.096302,
+        "Exploit": 0.007778
+      },
+      "equivalent_to_best": [
+        "eRandom",
+        "eFront"
+      ]
+    },
+    "SixHumpCamel": {
+      "best_method": "EI",
+      "best_median": 9.572541093127995e-07,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "PI": 0.000827,
+        "UCB": 0.012398,
+        "PFRandom": 0.0,
+        "eRandom": 0.31365,
+        "eFront": 0.429324,
+        "Exploit": 0.31365
+      },
+      "equivalent_to_best": [
+        "EI",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "Hartmann6": {
+      "best_method": "eRandom",
+      "best_median": 0.0008540479917393817,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.011273,
+        "PI": 0.031182,
+        "UCB": 0.0,
+        "PFRandom": 0.517781,
+        "eFront": 0.083778,
+        "Exploit": 0.728829
+      },
+      "equivalent_to_best": [
+        "PFRandom",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "GSobol": {
+      "best_method": "eRandom",
+      "best_median": 163.22888724441148,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.01688,
+        "PI": 0.07056,
+        "UCB": 0.01688,
+        "PFRandom": 2.9e-05,
+        "eFront": 0.01688,
+        "Exploit": 0.005612
+      },
+      "equivalent_to_best": [
+        "PI",
+        "eRandom"
+      ]
+    },
+    "Rosenbrock": {
+      "best_method": "eRandom",
+      "best_median": 1108.073831864223,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.06618,
+        "PI": 6e-06,
+        "UCB": 0.005751,
+        "PFRandom": 0.0,
+        "eFront": 0.106259,
+        "Exploit": 0.034959
+      },
+      "equivalent_to_best": [
+        "EI",
+        "eRandom",
+        "eFront"
+      ]
+    },
+    "StyblinskiTang": {
+      "best_method": "PI",
+      "best_median": 42.44386640425512,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.027257,
+        "UCB": 0.0,
+        "PFRandom": 0.0,
+        "eRandom": 0.054661,
+        "eFront": 0.238114,
+        "Exploit": 0.000532
+      },
+      "equivalent_to_best": [
+        "PI",
+        "eRandom",
+        "eFront"
+      ]
+    }
+  },
+  "equivalence_sets_two_sided": {
+    "GoldsteinPrice": {
+      "best_method": "eRandom",
+      "best_median": 4.0375549829274604e-05,
+      "holm_pvalues": {
+        "LHS": 0.002552,
+        "Explore": 0.002767,
+        "EI": 0.03506,
+        "PI": 0.03506,
+        "UCB": 0.002932,
+        "PFRandom": 0.002932,
+        "eFront": 0.192605,
+        "Exploit": 0.015556
+      },
+      "equivalent_to_best": [
+        "eRandom",
+        "eFront"
+      ]
+    },
+    "SixHumpCamel": {
+      "best_method": "EI",
+      "best_median": 9.572541093127995e-07,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "PI": 0.001653,
+        "UCB": 0.024797,
+        "PFRandom": 0.0,
+        "eRandom": 0.627299,
+        "eFront": 0.858648,
+        "Exploit": 0.627299
+      },
+      "equivalent_to_best": [
+        "EI",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "Hartmann6": {
+      "best_method": "eRandom",
+      "best_median": 0.0008540479917393817,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.022545,
+        "PI": 0.062364,
+        "UCB": 0.0,
+        "PFRandom": 1.0,
+        "eFront": 0.167557,
+        "Exploit": 1.0
+      },
+      "equivalent_to_best": [
+        "PI",
+        "PFRandom",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "GSobol": {
+      "best_method": "eRandom",
+      "best_median": 163.22888724441148,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.03376,
+        "PI": 0.14112,
+        "UCB": 0.03376,
+        "PFRandom": 5.8e-05,
+        "eFront": 0.03376,
+        "Exploit": 0.011225
+      },
+      "equivalent_to_best": [
+        "PI",
+        "eRandom"
+      ]
+    },
+    "Rosenbrock": {
+      "best_method": "eRandom",
+      "best_median": 1108.073831864223,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.132361,
+        "PI": 1.3e-05,
+        "UCB": 0.011501,
+        "PFRandom": 0.0,
+        "eFront": 0.212518,
+        "Exploit": 0.069918
+      },
+      "equivalent_to_best": [
+        "EI",
+        "eRandom",
+        "eFront",
+        "Exploit"
+      ]
+    },
+    "StyblinskiTang": {
+      "best_method": "PI",
+      "best_median": 42.44386640425512,
+      "holm_pvalues": {
+        "LHS": 0.0,
+        "Explore": 0.0,
+        "EI": 0.054513,
+        "UCB": 0.0,
+        "PFRandom": 0.0,
+        "eRandom": 0.109322,
+        "eFront": 0.476227,
+        "Exploit": 0.001064
+      },
+      "equivalent_to_best": [
+        "EI",
+        "PI",
+        "eRandom",
+        "eFront"
+      ]
+    }
+  },
+  "best_method_same_under_both_tests": {
+    "GoldsteinPrice": true,
+    "SixHumpCamel": true,
+    "Hartmann6": true,
+    "GSobol": true,
+    "Rosenbrock": true,
+    "StyblinskiTang": true
+  },
+  "best_method_same_on_all_problems": true,
+  "entries_that_differ": [
+    {
+      "problem": "Hartmann6",
+      "method": "PI",
+      "best_method": "eRandom",
+      "equivalent_one_sided": false,
+      "equivalent_two_sided": true,
+      "holm_p_one_sided": 0.031182,
+      "holm_p_two_sided": 0.062364,
+      "median_regret": 0.0010587788156750655
+    },
+    {
+      "problem": "Rosenbrock",
+      "method": "Exploit",
+      "best_method": "eRandom",
+      "equivalent_one_sided": false,
+      "equivalent_two_sided": true,
+      "holm_p_one_sided": 0.034959,
+      "holm_p_two_sided": 0.069918,
+      "median_regret": 1376.5981843890147
+    },
+    {
+      "problem": "StyblinskiTang",
+      "method": "EI",
+      "best_method": "PI",
+      "equivalent_one_sided": false,
+      "equivalent_two_sided": true,
+      "holm_p_one_sided": 0.027257,
+      "holm_p_two_sided": 0.054513,
+      "median_regret": 44.83637408841224
+    }
+  ],
+  "n_entries_that_differ": 3
+}

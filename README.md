@@ -2,7 +2,7 @@
 
 A pre-registered, optimiser-controlled study of greedy Bayesian optimisation and LogEI on the synthetic suite of De Ath et al. (2021), built on a controlled benchmark of acquisition strategies.
 
-**Report:** [`report/exploration_or_numerics.pdf`](report/exploration_or_numerics.pdf) (working paper, Version 2, December 2026). Version 1 (September 2026) is kept as [`report/exploration_or_numerics_v1.pdf`](report/exploration_or_numerics_v1.pdf). What changed: the marked-up comparison [`report/v1_to_v2_diff.pdf`](report/v1_to_v2_diff.pdf) and Appendix F of the paper.
+**Report:** [`report/exploration_or_numerics.pdf`](report/exploration_or_numerics.pdf) (working paper, Version 2.1, December 2026). Version 2.1 qualifies the result at d >= 6 and limits one statement of Section 4.2, following comments from the first author of De Ath et al. (2021). Version 1 (September 2026) is kept as [`report/exploration_or_numerics_v1.pdf`](report/exploration_or_numerics_v1.pdf). What changed: the marked-up comparison [`report/v1_to_v2_diff.pdf`](report/v1_to_v2_diff.pdf) and Appendix F of the paper.
 
 Author: Jianxiu Hou (jianxiuhou9@gmail.com).
 
@@ -34,7 +34,7 @@ Not tested were the sensitivity to epsilon, their real-world problems, and EI, U
 The surrogate of this study is BoTorch's default, which infers the noise variance with a lower bound of 1e-4 in standardised units. The released code of De Ath et al. fixes it at 1e-6 in raw units of the objective. Round 3 reruns the gradient-based arms with the noise fixed at their value and adds EI with BoTorch's default restart rule, which the gradient-based EI arm of the earlier sections did not use. Round 4 runs that EI arm with the noise fixed. The protocols are `docs/posthoc_protocol_r3.md` and `docs/posthoc_protocol_r4.md`, the audit of the surrogates is `docs/exp15_surrogate_audit.md`, and the results are in Section 6.5 of the paper.
 
 - Fixed noise lowers the mean log regret of every arm that was rerun. The number of method-problem pairs whose median regret is more than ten times theirs goes from 19 to 9 of 40. For EI the mean absolute per-problem gap to their runs stays near 5.5.
-- With fixed noise at T = 250, eps-PF leads EI with the default restart rule by 0.99 [0.61, 1.38] in mean log regret. LogEI recovers 0.22 [-0.10, 0.54] of that lead over the ten problems and all of it at d >= 6, where most of each lead comes from Hartmann6Log.
+- With fixed noise at T = 250, eps-PF leads EI with the default restart rule by 0.99 [0.61, 1.38] in mean log regret. LogEI recovers 0.22 [-0.10, 0.54] of that lead over the ten problems, and at d >= 6 it closes the gap to eps-PF on average, mostly through Hartmann6Log.
 - Without Cosines the lead of eps-PF is not separated from zero, and without WangFreitas LogEI recovers part of it. Over problems the intervals include zero.
 - No NSGA-II arm was run with fixed noise, so the three pre-registered verdicts and the statuses above are results for inferred noise.
 
